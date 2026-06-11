@@ -1,0 +1,501 @@
+nota_1er_trimestre,nota_2do_trimestre,edad,sexo,curso,zona,departamento,tipo_colegio,idioma_materno,asistencia_porcentaje,horas_estudio_semanal,reprobaciones_previas,realiza_tareas,participacion_clase,acceso_internet,tiene_computadora,educacion_madre,educacion_padre,trabajo_madre,trabajo_padre,ingreso_familiar,tamanio_familia,vive_con,apoyo_familiar,recibe_apoyo_escolar,horas_tv_videojuegos,actividades_extracurriculares,estado_salud,tiempo_traslado,nota_3er_trimestre
+60,64,15,M,2do_secundaria,urbana,Cochabamba,fiscal,espanol,88.3,3,0,a_veces,2,si,no,3,1,ama_de_casa,obrero,medio,7,ambos_padres,si,no,3,no,1,2,60
+67,69,12,M,1ro_secundaria,urbana,Pando,particular,espanol,89.7,5,0,casi_siempre,4,no,si,2,2,ama_de_casa,comerciante,medio,8,ambos_padres,si,no,2,no,2,3,63
+61,64,17,F,4to_secundaria,urbana,Beni,fiscal,espanol,88.7,4,2,siempre,4,si,no,2,4,comerciante,obrero,bajo,5,ambos_padres,si,si,5,no,3,3,68
+50,43,13,M,2do_secundaria,periurbana,Cochabamba,de_convenio,espanol,83.1,3,0,nunca,4,si,si,3,3,obrero,conductor,bajo,7,ambos_padres,no,si,3,no,5,2,45
+51,44,13,F,6to_secundaria,rural,Potosi,fiscal,quechua,79.6,2,0,casi_siempre,3,si,si,3,3,comerciante,comerciante,medio,3,ambos_padres,si,no,1,no,4,2,40
+40,44,13,M,2do_secundaria,urbana,Potosi,fiscal,espanol,80.2,2,1,a_veces,1,si,si,1,2,obrero,profesional,medio,5,tutores,si,no,3,no,5,1,33
+54,44,12,M,2do_secundaria,periurbana,La Paz,particular,aymara,79.7,1,0,casi_siempre,3,si,si,4,3,profesional,otro,medio,4,solo_madre,si,si,4,no,4,4,55
+65,61,16,M,4to_secundaria,periurbana,Santa Cruz,fiscal,espanol,95.6,4,1,siempre,5,no,no,3,3,ama_de_casa,profesional,medio,4,ambos_padres,no,si,4,si,3,1,65
+72,71,16,F,5to_secundaria,urbana,La Paz,fiscal,aymara,89.1,3,0,casi_siempre,4,no,si,4,1,otro,obrero,medio,6,ambos_padres,si,no,3,si,2,3,69
+61,52,15,M,3ro_secundaria,urbana,Potosi,de_convenio,espanol,46.7,4,0,casi_siempre,3,si,no,3,2,ama_de_casa,otro,medio,5,ambos_padres,si,no,4,no,5,1,53
+47,58,13,F,6to_secundaria,periurbana,La Paz,fiscal,espanol,89.9,1,0,siempre,3,si,si,2,1,obrero,comerciante,alto,6,solo_madre,si,si,2,si,4,4,51
+70,75,14,F,5to_secundaria,rural,La Paz,fiscal,guarani,84.3,5,0,a_veces,3,si,si,2,4,ama_de_casa,comerciante,medio,8,ambos_padres,si,no,3,si,3,3,65
+59,52,14,F,1ro_secundaria,periurbana,Cochabamba,fiscal,espanol,81.8,4,2,casi_siempre,5,no,si,4,4,comerciante,conductor,alto,7,ambos_padres,si,no,4,si,4,3,55
+53,46,17,M,6to_secundaria,urbana,Santa Cruz,particular,aymara,77.3,2,0,casi_siempre,4,si,no,4,0,comerciante,conductor,bajo,2,solo_madre,si,si,4,no,4,1,38
+56,43,13,M,3ro_secundaria,urbana,Potosi,fiscal,aymara,95.5,2,0,casi_siempre,4,si,si,0,3,ama_de_casa,obrero,bajo,8,solo_madre,si,si,3,si,4,2,47
+50,48,16,M,1ro_secundaria,urbana,Pando,fiscal,quechua,93.4,2,0,siempre,3,si,no,0,4,comerciante,obrero,bajo,4,solo_madre,no,si,4,no,5,2,49
+63,67,14,F,4to_secundaria,periurbana,Cochabamba,fiscal,espanol,72.7,3,0,siempre,4,no,no,2,1,ama_de_casa,conductor,medio,3,solo_padre,si,si,1,si,4,3,67
+40,44,14,M,5to_secundaria,periurbana,La Paz,fiscal,espanol,86.9,3,2,casi_siempre,3,no,si,3,2,ama_de_casa,obrero,alto,9,tutores,no,si,4,no,4,1,46
+57,64,14,F,6to_secundaria,urbana,Santa Cruz,fiscal,espanol,70.3,3,0,siempre,4,si,si,4,4,ama_de_casa,profesional,bajo,4,ambos_padres,si,no,2,no,2,4,67
+44,35,12,F,2do_secundaria,rural,Santa Cruz,fiscal,espanol,65.4,2,1,a_veces,3,si,si,1,0,comerciante,comerciante,alto,2,ambos_padres,si,no,2,no,2,3,47
+44,48,16,M,3ro_secundaria,periurbana,Cochabamba,fiscal,espanol,74.5,3,3,nunca,3,no,no,2,3,obrero,obrero,bajo,3,solo_madre,si,no,2,si,3,1,51
+46,44,13,M,6to_secundaria,periurbana,Cochabamba,fiscal,espanol,92.3,2,1,a_veces,4,no,no,2,1,comerciante,conductor,alto,5,solo_madre,si,no,3,no,1,3,48
+46,50,16,F,2do_secundaria,rural,Santa Cruz,fiscal,espanol,93.4,2,3,casi_siempre,5,si,si,4,4,obrero,conductor,medio,9,tutores,no,si,2,no,4,2,51
+59,61,12,M,6to_secundaria,urbana,Cochabamba,fiscal,espanol,88.2,3,0,casi_siempre,1,si,si,3,4,profesional,otro,bajo,5,ambos_padres,si,si,2,no,4,2,57
+62,53,17,M,1ro_secundaria,rural,Santa Cruz,fiscal,espanol,90.7,3,0,casi_siempre,4,si,no,3,4,profesional,conductor,medio,8,ambos_padres,si,si,1,no,2,1,61
+63,55,13,F,2do_secundaria,urbana,Santa Cruz,fiscal,espanol,88.2,4,0,siempre,3,si,si,2,2,profesional,obrero,bajo,9,ambos_padres,no,si,2,no,5,2,67
+56,62,16,M,2do_secundaria,urbana,Potosi,fiscal,espanol,74.3,2,1,casi_siempre,3,si,si,2,4,comerciante,profesional,bajo,4,ambos_padres,si,no,3,no,3,3,60
+54,54,16,F,6to_secundaria,rural,Santa Cruz,fiscal,quechua,87.2,3,4,casi_siempre,1,no,si,2,3,profesional,conductor,bajo,3,ambos_padres,no,no,3,no,3,2,62
+59,64,17,F,4to_secundaria,rural,La Paz,fiscal,espanol,91.6,3,0,nunca,3,si,si,1,2,ama_de_casa,obrero,alto,7,solo_madre,si,si,2,no,3,2,53
+49,53,14,F,4to_secundaria,urbana,Potosi,particular,espanol,91.1,1,1,nunca,3,si,si,4,3,obrero,obrero,medio,9,ambos_padres,si,si,4,no,3,2,46
+53,54,16,M,5to_secundaria,periurbana,Santa Cruz,fiscal,espanol,96.3,3,0,casi_siempre,1,si,si,3,0,profesional,comerciante,bajo,3,solo_madre,no,si,4,no,3,3,58
+53,46,14,M,1ro_secundaria,periurbana,La Paz,fiscal,quechua,90.5,2,1,casi_siempre,3,si,si,4,2,ama_de_casa,otro,medio,6,solo_madre,si,si,4,no,4,1,54
+54,53,13,F,4to_secundaria,rural,Santa Cruz,fiscal,espanol,86.2,1,0,siempre,5,no,no,4,1,profesional,obrero,medio,2,ambos_padres,no,si,2,si,3,3,60
+60,57,14,M,6to_secundaria,urbana,Cochabamba,fiscal,espanol,94.8,5,4,a_veces,2,no,si,2,1,ama_de_casa,profesional,bajo,8,ambos_padres,no,si,4,no,5,2,57
+71,81,13,M,4to_secundaria,rural,Potosi,de_convenio,aymara,81.7,5,1,nunca,4,si,si,3,0,ama_de_casa,obrero,medio,5,solo_madre,no,no,2,no,2,1,70
+73,74,17,M,5to_secundaria,urbana,Cochabamba,fiscal,aymara,71.4,4,0,casi_siempre,3,no,si,4,3,ama_de_casa,obrero,bajo,4,solo_madre,si,si,1,no,2,1,70
+54,64,12,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,80.0,3,0,casi_siempre,4,no,no,3,2,obrero,comerciante,bajo,3,solo_padre,si,si,2,si,2,2,51
+58,58,15,M,5to_secundaria,urbana,La Paz,fiscal,espanol,73.1,1,0,nunca,3,si,si,1,3,profesional,conductor,medio,5,solo_padre,si,no,4,no,4,3,50
+53,49,15,F,2do_secundaria,urbana,Cochabamba,fiscal,espanol,73.9,4,0,siempre,2,si,si,2,0,obrero,profesional,bajo,4,tutores,no,si,2,no,2,2,56
+70,67,15,M,2do_secundaria,rural,Chuquisaca,fiscal,espanol,80.3,3,0,a_veces,2,si,no,1,2,ama_de_casa,comerciante,medio,9,ambos_padres,no,no,1,si,5,3,70
+52,53,15,M,4to_secundaria,urbana,Oruro,fiscal,guarani,72.5,2,2,casi_siempre,1,si,si,4,2,comerciante,profesional,medio,5,solo_padre,si,si,1,no,4,1,54
+57,50,13,F,4to_secundaria,rural,La Paz,particular,espanol,78.3,3,1,casi_siempre,2,si,si,2,3,profesional,obrero,bajo,4,solo_madre,si,no,4,si,4,2,44
+54,48,15,F,5to_secundaria,urbana,La Paz,fiscal,aymara,59.3,1,0,a_veces,4,si,no,1,2,ama_de_casa,otro,medio,5,solo_padre,si,si,3,no,4,4,47
+67,66,14,M,5to_secundaria,periurbana,Cochabamba,fiscal,espanol,84.6,5,0,casi_siempre,5,si,si,3,2,profesional,conductor,bajo,7,ambos_padres,no,no,2,no,3,3,61
+63,72,17,M,6to_secundaria,rural,Santa Cruz,fiscal,guarani,82.0,2,2,siempre,4,si,si,2,4,ama_de_casa,otro,alto,6,tutores,si,si,3,si,3,1,73
+65,50,16,F,1ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,72.2,4,1,casi_siempre,4,si,si,2,2,ama_de_casa,comerciante,medio,2,ambos_padres,si,no,3,si,3,2,53
+60,67,17,F,6to_secundaria,periurbana,Santa Cruz,fiscal,espanol,89.9,3,0,siempre,2,si,no,1,1,comerciante,comerciante,alto,5,solo_madre,si,no,3,no,4,1,58
+39,37,12,F,2do_secundaria,periurbana,Santa Cruz,fiscal,espanol,93.3,3,1,a_veces,3,si,no,3,0,profesional,obrero,medio,2,ambos_padres,si,no,2,si,3,2,41
+71,58,14,F,6to_secundaria,rural,Oruro,fiscal,espanol,62.7,3,0,siempre,3,si,si,2,4,ama_de_casa,profesional,bajo,5,ambos_padres,no,si,4,no,2,3,58
+50,58,13,M,5to_secundaria,rural,Cochabamba,fiscal,espanol,72.8,2,0,casi_siempre,3,si,no,3,0,ama_de_casa,conductor,medio,8,ambos_padres,si,no,2,no,5,3,62
+73,77,12,F,6to_secundaria,urbana,La Paz,particular,quechua,72.8,5,0,siempre,3,no,si,2,4,ama_de_casa,obrero,alto,3,ambos_padres,si,no,3,no,1,1,71
+68,73,13,M,3ro_secundaria,rural,Santa Cruz,fiscal,espanol,70.7,4,0,casi_siempre,3,si,no,4,2,ama_de_casa,otro,medio,6,ambos_padres,si,si,1,si,5,4,61
+60,66,15,F,1ro_secundaria,urbana,Beni,particular,quechua,92.0,5,0,siempre,3,no,no,2,4,ama_de_casa,profesional,alto,8,solo_madre,si,no,2,no,4,2,53
+47,62,13,F,5to_secundaria,urbana,Oruro,fiscal,espanol,79.7,4,3,casi_siempre,3,si,no,2,3,comerciante,obrero,alto,7,ambos_padres,si,si,2,no,3,2,55
+49,52,15,F,4to_secundaria,rural,Santa Cruz,fiscal,espanol,78.8,3,2,nunca,4,si,si,4,4,profesional,obrero,bajo,6,ambos_padres,si,no,3,si,2,2,47
+47,51,16,M,6to_secundaria,urbana,Santa Cruz,de_convenio,guarani,58.0,5,1,nunca,4,si,si,2,2,comerciante,comerciante,bajo,2,ambos_padres,si,si,1,si,2,2,45
+57,60,15,M,5to_secundaria,rural,Tarija,fiscal,espanol,89.6,1,0,siempre,3,si,no,1,3,profesional,obrero,medio,3,ambos_padres,si,no,4,si,4,2,65
+55,62,14,F,4to_secundaria,urbana,Cochabamba,particular,espanol,67.1,2,0,casi_siempre,5,si,no,0,2,profesional,profesional,medio,4,ambos_padres,si,no,2,no,4,2,61
+60,56,14,F,4to_secundaria,urbana,Cochabamba,particular,espanol,82.7,1,1,siempre,5,si,no,3,2,ama_de_casa,profesional,alto,8,ambos_padres,si,si,3,si,4,2,58
+51,51,14,F,2do_secundaria,urbana,Pando,fiscal,espanol,85.3,3,0,casi_siempre,3,si,si,2,2,ama_de_casa,profesional,alto,6,ambos_padres,si,si,4,si,5,1,61
+74,68,13,M,2do_secundaria,urbana,Potosi,fiscal,aymara,98.3,3,0,casi_siempre,3,si,si,3,4,obrero,comerciante,medio,7,solo_madre,no,si,3,no,4,3,72
+45,32,15,M,5to_secundaria,periurbana,Cochabamba,fiscal,quechua,66.3,2,0,nunca,3,no,si,1,4,ama_de_casa,obrero,bajo,8,ambos_padres,si,no,4,no,3,2,35
+62,59,14,F,5to_secundaria,urbana,Cochabamba,de_convenio,espanol,45.8,4,2,siempre,5,no,si,1,3,ama_de_casa,profesional,medio,3,ambos_padres,si,no,3,no,3,1,53
+48,37,16,M,3ro_secundaria,urbana,Cochabamba,particular,aymara,84.2,3,0,siempre,5,no,si,0,2,ama_de_casa,comerciante,bajo,3,ambos_padres,no,no,2,no,5,3,48
+54,56,16,F,1ro_secundaria,urbana,La Paz,fiscal,espanol,100.0,2,0,siempre,2,si,no,2,2,profesional,profesional,alto,2,tutores,si,si,4,si,3,4,58
+60,65,15,M,1ro_secundaria,urbana,Beni,fiscal,espanol,96.9,3,1,casi_siempre,3,si,si,2,3,comerciante,profesional,medio,7,ambos_padres,si,no,2,no,2,4,63
+54,52,14,F,5to_secundaria,periurbana,Cochabamba,fiscal,aymara,84.5,2,0,casi_siempre,3,si,no,2,1,otro,profesional,medio,3,ambos_padres,si,no,3,si,4,2,49
+48,61,13,F,2do_secundaria,urbana,Potosi,fiscal,espanol,76.1,4,0,siempre,3,no,no,2,1,obrero,comerciante,bajo,9,ambos_padres,si,no,4,no,3,1,59
+65,52,16,F,6to_secundaria,periurbana,La Paz,fiscal,quechua,91.7,1,0,casi_siempre,2,no,si,4,2,comerciante,obrero,medio,3,ambos_padres,si,si,2,no,5,2,53
+59,68,14,M,3ro_secundaria,rural,Santa Cruz,fiscal,quechua,70.3,5,0,siempre,5,si,si,2,1,comerciante,obrero,medio,4,ambos_padres,si,no,2,si,4,1,64
+48,56,13,F,1ro_secundaria,periurbana,La Paz,fiscal,aymara,87.7,4,1,siempre,4,no,si,2,1,ama_de_casa,obrero,medio,2,ambos_padres,si,si,3,no,2,4,62
+69,56,13,M,5to_secundaria,rural,Oruro,fiscal,aymara,88.1,2,0,siempre,4,si,si,3,1,ama_de_casa,conductor,bajo,2,ambos_padres,si,no,4,no,5,1,58
+49,66,13,F,2do_secundaria,urbana,Santa Cruz,particular,espanol,94.7,1,0,siempre,5,si,si,2,0,ama_de_casa,obrero,medio,7,ambos_padres,si,si,5,si,3,1,50
+55,56,16,M,2do_secundaria,urbana,Santa Cruz,de_convenio,espanol,100.0,4,2,casi_siempre,4,si,no,2,0,ama_de_casa,obrero,alto,3,ambos_padres,si,no,3,no,3,2,51
+47,46,13,M,2do_secundaria,rural,La Paz,particular,espanol,86.7,4,2,casi_siempre,3,no,si,4,4,ama_de_casa,conductor,bajo,4,solo_madre,si,si,3,no,3,2,55
+65,52,15,M,6to_secundaria,periurbana,La Paz,particular,quechua,75.9,4,2,siempre,4,no,si,4,2,ama_de_casa,profesional,bajo,5,tutores,no,si,5,no,2,3,57
+41,43,14,M,4to_secundaria,periurbana,La Paz,fiscal,espanol,81.7,4,0,nunca,2,no,si,1,2,ama_de_casa,obrero,bajo,6,ambos_padres,si,no,1,no,4,2,43
+55,54,15,F,6to_secundaria,periurbana,Cochabamba,fiscal,espanol,60.8,1,0,siempre,4,si,si,4,2,otro,profesional,medio,9,solo_madre,no,si,2,no,2,1,52
+48,46,16,M,2do_secundaria,urbana,Santa Cruz,fiscal,espanol,73.7,3,4,siempre,2,si,no,2,1,comerciante,profesional,medio,8,tutores,si,no,4,si,3,1,48
+60,57,16,F,5to_secundaria,urbana,Santa Cruz,particular,guarani,77.1,2,1,siempre,4,no,si,2,4,otro,conductor,medio,2,solo_padre,si,si,4,si,3,2,54
+57,61,14,F,3ro_secundaria,periurbana,Santa Cruz,de_convenio,quechua,75.7,4,0,siempre,2,si,si,2,3,comerciante,comerciante,bajo,4,ambos_padres,si,si,4,no,4,1,61
+49,51,12,M,6to_secundaria,periurbana,Santa Cruz,particular,espanol,83.8,3,0,casi_siempre,2,si,no,4,1,comerciante,profesional,medio,7,solo_madre,si,no,3,si,5,2,49
+57,47,14,F,5to_secundaria,urbana,La Paz,particular,espanol,72.1,3,0,casi_siempre,2,no,si,2,2,comerciante,comerciante,medio,4,ambos_padres,si,no,1,no,3,2,49
+45,44,15,M,2do_secundaria,rural,La Paz,fiscal,espanol,95.5,1,2,a_veces,1,si,si,2,4,ama_de_casa,profesional,medio,3,ambos_padres,si,no,3,si,3,3,41
+57,45,15,M,3ro_secundaria,urbana,La Paz,fiscal,espanol,82.0,3,0,casi_siempre,4,si,si,2,4,ama_de_casa,comerciante,alto,9,ambos_padres,no,no,2,si,3,4,51
+51,53,15,M,1ro_secundaria,urbana,Potosi,fiscal,espanol,81.9,3,0,casi_siempre,4,no,si,1,2,otro,obrero,bajo,6,ambos_padres,no,no,2,si,3,4,51
+66,58,13,F,1ro_secundaria,rural,Santa Cruz,fiscal,aymara,78.1,4,0,casi_siempre,3,si,no,1,2,otro,conductor,medio,2,ambos_padres,si,no,4,no,4,4,62
+57,56,15,M,5to_secundaria,periurbana,La Paz,fiscal,guarani,83.9,3,1,siempre,2,si,no,1,1,ama_de_casa,conductor,medio,5,ambos_padres,si,no,1,no,4,1,36
+50,61,13,F,3ro_secundaria,urbana,La Paz,fiscal,espanol,91.9,4,2,siempre,2,si,no,1,4,ama_de_casa,profesional,medio,3,solo_madre,no,si,4,si,3,1,53
+62,51,16,F,5to_secundaria,urbana,Potosi,fiscal,espanol,71.6,3,0,a_veces,1,si,si,1,1,comerciante,otro,medio,2,ambos_padres,si,no,3,no,3,1,51
+54,58,14,F,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,74.1,2,1,casi_siempre,2,si,no,1,4,ama_de_casa,obrero,medio,8,ambos_padres,si,no,3,si,2,3,62
+55,52,15,M,3ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,78.4,4,3,siempre,5,si,no,2,2,comerciante,profesional,alto,7,ambos_padres,no,si,1,no,4,4,48
+62,70,12,F,5to_secundaria,urbana,Cochabamba,fiscal,espanol,65.8,4,0,nunca,3,si,si,1,2,ama_de_casa,conductor,bajo,2,ambos_padres,si,no,2,si,2,3,64
+68,60,14,F,3ro_secundaria,rural,La Paz,fiscal,espanol,72.2,3,0,a_veces,3,si,si,2,2,comerciante,obrero,bajo,4,ambos_padres,si,no,1,no,5,1,68
+47,46,15,F,6to_secundaria,rural,Pando,fiscal,espanol,76.3,4,0,a_veces,2,si,si,4,1,ama_de_casa,obrero,medio,8,tutores,no,no,5,no,4,4,43
+50,55,13,F,2do_secundaria,rural,Oruro,fiscal,quechua,92.5,3,1,casi_siempre,2,no,no,2,1,comerciante,comerciante,medio,6,ambos_padres,si,si,4,no,3,2,55
+36,39,16,F,3ro_secundaria,urbana,Cochabamba,particular,quechua,85.2,3,1,a_veces,3,si,no,3,1,ama_de_casa,obrero,bajo,9,ambos_padres,si,si,3,si,4,1,37
+57,51,15,M,6to_secundaria,periurbana,Potosi,fiscal,espanol,84.3,3,1,siempre,4,si,no,1,1,comerciante,conductor,bajo,5,solo_padre,si,no,2,no,5,2,51
+50,46,15,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,92.2,1,1,casi_siempre,3,si,si,1,3,otro,obrero,bajo,6,ambos_padres,si,si,5,no,4,1,43
+52,52,14,M,6to_secundaria,urbana,Cochabamba,particular,aymara,80.4,2,0,casi_siempre,1,si,si,0,2,comerciante,obrero,alto,4,solo_padre,si,no,2,no,3,2,49
+44,54,14,M,5to_secundaria,urbana,Cochabamba,particular,guarani,86.7,1,2,casi_siempre,3,no,si,1,0,obrero,obrero,bajo,5,ambos_padres,si,si,2,si,3,1,63
+39,33,15,M,1ro_secundaria,urbana,La Paz,particular,espanol,80.8,3,0,casi_siempre,3,si,no,2,4,obrero,conductor,bajo,5,ambos_padres,no,si,3,si,5,2,44
+64,63,14,M,4to_secundaria,rural,La Paz,fiscal,espanol,85.2,3,0,siempre,2,no,si,1,4,otro,profesional,bajo,9,ambos_padres,si,si,5,no,4,2,68
+75,75,15,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,75.0,3,1,siempre,5,si,no,1,4,obrero,obrero,medio,3,ambos_padres,si,no,1,si,4,3,75
+50,53,14,F,4to_secundaria,urbana,La Paz,fiscal,espanol,52.7,5,1,siempre,4,si,no,1,4,profesional,comerciante,bajo,5,ambos_padres,no,no,2,si,5,2,44
+51,58,13,M,3ro_secundaria,rural,Potosi,fiscal,espanol,80.4,2,0,casi_siempre,3,si,si,2,1,obrero,obrero,medio,2,solo_padre,si,no,5,si,5,2,55
+47,50,13,F,5to_secundaria,urbana,Chuquisaca,de_convenio,espanol,99.1,3,2,siempre,3,si,si,1,2,ama_de_casa,obrero,bajo,6,solo_madre,si,si,2,no,5,3,56
+64,62,12,M,5to_secundaria,periurbana,La Paz,fiscal,espanol,93.1,4,2,siempre,3,si,no,2,3,comerciante,comerciante,alto,7,solo_madre,si,si,1,si,2,4,58
+62,67,14,F,6to_secundaria,urbana,Cochabamba,fiscal,espanol,93.6,2,0,siempre,3,si,no,2,3,otro,obrero,bajo,7,solo_madre,si,si,3,no,4,1,70
+38,41,16,F,3ro_secundaria,urbana,Oruro,fiscal,espanol,96.8,1,4,nunca,4,si,si,3,1,profesional,profesional,medio,6,ambos_padres,si,si,4,no,4,2,44
+44,43,16,M,5to_secundaria,rural,Oruro,fiscal,aymara,83.1,2,0,nunca,4,si,no,0,3,otro,comerciante,alto,3,solo_madre,si,no,3,si,4,1,54
+45,49,13,M,5to_secundaria,urbana,Santa Cruz,fiscal,espanol,84.4,2,0,a_veces,2,si,no,3,1,profesional,profesional,medio,5,ambos_padres,si,si,5,no,4,1,45
+68,63,17,M,3ro_secundaria,periurbana,Cochabamba,particular,quechua,74.6,5,0,siempre,3,no,no,2,1,obrero,comerciante,medio,4,solo_madre,si,si,3,si,3,2,60
+41,40,15,M,6to_secundaria,urbana,Cochabamba,particular,espanol,78.2,4,2,casi_siempre,3,no,no,1,2,profesional,profesional,bajo,8,ambos_padres,si,si,1,no,4,3,41
+57,55,17,F,6to_secundaria,urbana,Santa Cruz,de_convenio,espanol,89.4,3,1,casi_siempre,5,si,no,4,2,profesional,profesional,bajo,8,solo_madre,si,si,5,no,4,1,64
+72,80,15,F,6to_secundaria,urbana,Pando,fiscal,espanol,96.4,4,0,siempre,4,si,si,4,2,comerciante,obrero,medio,2,solo_padre,si,si,3,no,2,3,67
+52,35,16,M,6to_secundaria,urbana,Cochabamba,fiscal,espanol,80.3,4,0,siempre,3,si,no,1,1,otro,conductor,alto,3,ambos_padres,si,no,2,si,4,3,36
+66,64,12,M,1ro_secundaria,urbana,Tarija,fiscal,espanol,76.6,2,1,siempre,2,no,si,2,4,obrero,obrero,medio,8,ambos_padres,si,si,3,no,3,4,62
+57,59,13,M,3ro_secundaria,periurbana,La Paz,fiscal,espanol,82.0,4,0,casi_siempre,4,si,si,3,1,obrero,comerciante,medio,9,ambos_padres,si,no,2,no,3,1,57
+52,44,12,M,1ro_secundaria,urbana,Chuquisaca,de_convenio,espanol,89.2,3,2,siempre,2,si,si,3,1,profesional,otro,medio,9,ambos_padres,no,si,1,no,1,4,50
+50,54,15,F,5to_secundaria,urbana,Santa Cruz,fiscal,quechua,64.7,4,2,casi_siempre,3,no,si,1,4,ama_de_casa,obrero,medio,5,solo_madre,si,si,1,no,3,1,58
+65,63,14,M,1ro_secundaria,urbana,Cochabamba,particular,espanol,54.4,4,0,a_veces,2,si,si,1,4,ama_de_casa,comerciante,bajo,7,tutores,si,no,3,si,4,2,58
+54,56,16,F,6to_secundaria,rural,Santa Cruz,fiscal,quechua,75.4,3,3,a_veces,4,si,no,2,4,otro,conductor,medio,4,ambos_padres,no,si,4,no,4,1,44
+47,33,14,M,5to_secundaria,rural,La Paz,fiscal,espanol,67.4,2,0,casi_siempre,2,si,si,2,3,comerciante,comerciante,alto,5,ambos_padres,si,no,3,si,4,1,53
+45,50,16,M,1ro_secundaria,periurbana,La Paz,fiscal,espanol,75.9,2,4,casi_siempre,3,si,si,2,2,ama_de_casa,obrero,bajo,3,solo_madre,si,no,5,si,5,3,40
+62,57,13,F,1ro_secundaria,rural,La Paz,fiscal,espanol,80.2,3,1,siempre,5,si,si,2,2,ama_de_casa,obrero,medio,9,ambos_padres,si,no,2,no,3,2,54
+58,62,13,M,3ro_secundaria,urbana,La Paz,particular,quechua,76.6,4,1,a_veces,2,no,si,2,1,obrero,profesional,bajo,4,ambos_padres,no,si,2,no,2,1,65
+63,68,14,F,1ro_secundaria,urbana,Cochabamba,fiscal,guarani,99.4,4,0,siempre,3,si,si,3,2,obrero,conductor,medio,8,solo_padre,si,si,2,no,5,1,64
+37,34,14,F,5to_secundaria,periurbana,Oruro,particular,aymara,85.9,1,2,casi_siempre,3,si,si,0,2,obrero,profesional,bajo,4,solo_madre,si,si,2,si,3,2,37
+52,55,14,M,6to_secundaria,periurbana,Santa Cruz,particular,espanol,85.6,3,0,casi_siempre,1,si,no,2,1,profesional,comerciante,medio,4,ambos_padres,no,no,2,si,5,1,55
+62,61,16,M,3ro_secundaria,urbana,La Paz,fiscal,aymara,89.5,3,0,casi_siempre,4,si,si,3,3,comerciante,otro,medio,4,ambos_padres,si,si,4,no,5,3,68
+66,49,12,F,1ro_secundaria,urbana,Potosi,particular,espanol,68.3,2,0,casi_siempre,1,si,si,4,2,ama_de_casa,otro,bajo,9,solo_madre,si,si,5,no,4,1,53
+44,54,14,F,3ro_secundaria,rural,Santa Cruz,fiscal,aymara,94.5,2,1,casi_siempre,3,si,si,2,1,ama_de_casa,obrero,medio,8,solo_madre,si,no,5,si,5,1,58
+61,53,16,F,4to_secundaria,rural,Beni,fiscal,espanol,81.1,3,0,casi_siempre,3,no,no,2,1,obrero,obrero,medio,5,solo_padre,si,no,2,no,2,2,44
+63,58,12,M,3ro_secundaria,urbana,Santa Cruz,particular,espanol,90.0,5,1,a_veces,4,si,si,1,3,ama_de_casa,comerciante,alto,4,ambos_padres,si,no,4,si,3,2,65
+44,41,17,F,6to_secundaria,periurbana,La Paz,de_convenio,espanol,69.1,3,2,a_veces,4,si,no,2,0,profesional,conductor,bajo,5,tutores,si,si,2,no,4,2,38
+62,61,17,M,4to_secundaria,urbana,Cochabamba,fiscal,espanol,63.4,3,0,casi_siempre,3,si,no,2,3,comerciante,comerciante,medio,4,ambos_padres,no,si,1,no,3,1,67
+54,55,12,F,4to_secundaria,urbana,Santa Cruz,fiscal,quechua,91.8,4,1,siempre,1,si,si,1,2,comerciante,comerciante,bajo,9,solo_madre,no,si,4,no,5,4,56
+60,61,14,F,3ro_secundaria,urbana,La Paz,fiscal,aymara,86.5,3,0,casi_siempre,4,no,no,2,2,otro,obrero,alto,4,ambos_padres,si,no,3,si,2,2,55
+39,38,14,M,5to_secundaria,urbana,La Paz,fiscal,espanol,71.2,5,2,siempre,3,si,si,2,2,ama_de_casa,comerciante,alto,3,ambos_padres,si,si,2,no,4,1,47
+59,56,16,F,6to_secundaria,urbana,La Paz,fiscal,quechua,71.6,5,2,siempre,4,si,no,0,3,profesional,comerciante,medio,5,tutores,si,no,3,no,4,2,63
+52,53,15,M,5to_secundaria,rural,La Paz,de_convenio,quechua,95.5,2,0,siempre,4,si,si,2,2,ama_de_casa,profesional,alto,7,ambos_padres,no,no,2,no,4,3,57
+49,63,15,F,6to_secundaria,urbana,Cochabamba,fiscal,espanol,67.7,3,1,siempre,4,si,no,1,2,ama_de_casa,comerciante,medio,9,ambos_padres,no,si,4,no,3,1,52
+57,57,16,M,6to_secundaria,periurbana,Cochabamba,fiscal,espanol,100.0,3,0,casi_siempre,3,si,no,2,2,comerciante,comerciante,medio,5,solo_madre,si,no,3,si,3,1,55
+51,57,13,F,5to_secundaria,urbana,La Paz,fiscal,espanol,71.2,2,0,siempre,3,no,no,1,1,ama_de_casa,comerciante,bajo,9,solo_madre,si,si,5,no,5,3,53
+62,61,16,M,2do_secundaria,urbana,Santa Cruz,fiscal,espanol,89.7,1,2,siempre,4,si,no,4,4,obrero,comerciante,medio,6,solo_padre,si,no,1,si,3,2,60
+54,51,15,F,4to_secundaria,rural,Santa Cruz,fiscal,espanol,78.1,3,0,casi_siempre,3,no,no,2,3,comerciante,obrero,bajo,8,ambos_padres,si,si,2,no,5,2,56
+56,56,15,F,3ro_secundaria,periurbana,Cochabamba,fiscal,espanol,89.2,3,0,casi_siempre,2,si,no,3,2,ama_de_casa,conductor,alto,7,ambos_padres,si,no,3,si,4,1,47
+51,49,16,M,5to_secundaria,rural,La Paz,particular,espanol,75.5,1,0,nunca,5,no,si,3,3,ama_de_casa,obrero,medio,3,tutores,no,si,3,no,4,1,51
+50,53,15,M,5to_secundaria,rural,La Paz,fiscal,espanol,80.0,2,2,siempre,5,no,no,2,4,profesional,obrero,medio,5,ambos_padres,si,no,2,si,4,2,50
+71,77,13,F,3ro_secundaria,urbana,Cochabamba,fiscal,aymara,82.5,5,0,siempre,3,si,si,1,3,obrero,comerciante,bajo,3,solo_padre,si,no,4,si,3,1,68
+52,52,14,M,4to_secundaria,urbana,La Paz,particular,espanol,70.0,2,0,a_veces,1,si,no,2,3,comerciante,comerciante,bajo,7,ambos_padres,si,si,4,si,4,2,47
+52,59,14,F,3ro_secundaria,rural,Cochabamba,fiscal,espanol,90.9,2,1,casi_siempre,3,si,si,2,3,comerciante,profesional,bajo,3,solo_padre,si,no,5,no,5,2,54
+44,40,12,M,6to_secundaria,rural,Santa Cruz,fiscal,espanol,75.8,3,2,casi_siempre,4,si,si,3,3,obrero,obrero,medio,3,ambos_padres,no,si,4,no,3,1,26
+62,61,17,F,2do_secundaria,periurbana,Santa Cruz,fiscal,espanol,79.3,5,0,a_veces,5,si,si,2,2,profesional,obrero,bajo,2,ambos_padres,no,si,4,no,5,4,59
+54,51,13,M,6to_secundaria,periurbana,La Paz,fiscal,espanol,70.1,2,0,siempre,2,si,no,1,3,ama_de_casa,obrero,alto,5,solo_padre,si,no,3,si,4,3,49
+50,53,15,M,2do_secundaria,periurbana,Cochabamba,fiscal,espanol,51.3,4,0,a_veces,1,si,no,2,1,profesional,profesional,medio,3,ambos_padres,si,no,4,no,2,3,55
+58,55,15,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,79.7,4,0,nunca,5,no,si,2,4,profesional,comerciante,bajo,2,solo_madre,no,si,2,no,3,1,52
+58,61,12,M,6to_secundaria,periurbana,Potosi,particular,espanol,100.0,2,0,casi_siempre,3,si,no,2,4,profesional,conductor,medio,2,solo_madre,no,si,2,si,5,1,57
+65,60,17,M,4to_secundaria,rural,Santa Cruz,particular,espanol,91.4,4,1,siempre,3,si,no,2,0,profesional,profesional,medio,9,solo_madre,no,si,2,no,3,2,71
+54,54,16,M,6to_secundaria,periurbana,Santa Cruz,fiscal,espanol,81.8,3,1,nunca,5,si,no,2,3,otro,obrero,medio,4,tutores,si,no,3,no,5,1,59
+51,55,15,F,5to_secundaria,urbana,Cochabamba,fiscal,quechua,78.8,3,1,siempre,1,no,no,4,1,ama_de_casa,obrero,medio,4,ambos_padres,no,si,2,si,5,4,57
+55,44,13,F,2do_secundaria,urbana,Cochabamba,fiscal,espanol,82.3,3,0,casi_siempre,4,no,no,2,2,otro,obrero,alto,8,ambos_padres,si,no,5,si,3,1,48
+47,62,13,F,2do_secundaria,urbana,Potosi,fiscal,espanol,88.6,3,2,a_veces,1,no,si,1,3,comerciante,otro,medio,7,ambos_padres,si,si,2,no,2,2,58
+36,39,14,M,4to_secundaria,urbana,La Paz,fiscal,espanol,67.8,1,0,a_veces,3,si,no,1,1,profesional,otro,alto,5,ambos_padres,si,si,1,si,4,2,39
+54,44,13,F,2do_secundaria,rural,Chuquisaca,fiscal,aymara,95.4,4,4,casi_siempre,4,si,si,1,3,ama_de_casa,obrero,alto,4,ambos_padres,no,no,3,no,3,2,50
+60,60,15,M,2do_secundaria,urbana,Santa Cruz,fiscal,espanol,90.6,3,1,casi_siempre,3,no,no,1,3,comerciante,obrero,bajo,7,ambos_padres,si,no,1,no,4,1,61
+50,52,17,F,4to_secundaria,urbana,Santa Cruz,particular,quechua,90.6,2,0,siempre,5,si,no,1,2,profesional,profesional,alto,5,ambos_padres,no,no,1,no,3,2,49
+44,44,15,M,6to_secundaria,urbana,La Paz,fiscal,quechua,87.3,1,1,siempre,3,si,si,1,0,profesional,otro,bajo,7,ambos_padres,si,no,2,no,4,1,52
+67,72,16,M,3ro_secundaria,periurbana,Santa Cruz,particular,espanol,82.2,3,0,siempre,3,si,no,2,1,ama_de_casa,obrero,alto,8,ambos_padres,si,si,3,si,4,3,68
+51,54,15,M,6to_secundaria,urbana,Cochabamba,particular,espanol,90.1,4,1,casi_siempre,2,si,si,1,2,comerciante,comerciante,medio,8,solo_padre,si,no,3,no,3,1,55
+50,55,14,F,5to_secundaria,urbana,La Paz,fiscal,espanol,89.1,1,0,siempre,3,no,si,4,4,ama_de_casa,profesional,alto,2,ambos_padres,si,no,4,si,3,4,61
+58,58,16,M,5to_secundaria,urbana,La Paz,particular,espanol,77.8,3,0,casi_siempre,3,si,no,1,2,otro,comerciante,alto,2,ambos_padres,si,no,4,no,3,3,61
+55,52,14,F,2do_secundaria,urbana,Tarija,particular,espanol,75.1,2,2,casi_siempre,1,si,si,2,1,obrero,obrero,alto,5,solo_padre,si,si,3,no,3,1,45
+45,59,16,M,5to_secundaria,urbana,Santa Cruz,fiscal,espanol,83.2,3,0,nunca,3,si,no,2,2,ama_de_casa,obrero,medio,7,ambos_padres,si,si,2,no,4,3,56
+44,37,14,F,3ro_secundaria,urbana,Cochabamba,fiscal,espanol,100.0,2,2,nunca,3,si,si,4,2,obrero,profesional,bajo,7,tutores,si,no,2,no,5,1,46
+62,60,13,F,2do_secundaria,rural,La Paz,fiscal,espanol,67.1,4,0,siempre,4,no,no,1,3,otro,comerciante,bajo,4,solo_madre,si,no,4,no,3,4,64
+50,51,16,M,5to_secundaria,urbana,Santa Cruz,de_convenio,aymara,64.4,3,1,casi_siempre,4,si,si,2,1,comerciante,otro,medio,4,ambos_padres,si,si,1,si,4,2,45
+57,67,15,M,1ro_secundaria,urbana,Santa Cruz,fiscal,espanol,84.0,5,1,casi_siempre,4,no,no,4,3,profesional,conductor,bajo,5,solo_madre,si,si,1,no,4,1,62
+51,49,16,F,1ro_secundaria,periurbana,Santa Cruz,fiscal,aymara,82.6,2,0,casi_siempre,1,si,si,4,2,comerciante,conductor,medio,6,solo_madre,si,no,4,si,3,2,58
+53,43,17,F,1ro_secundaria,urbana,Santa Cruz,fiscal,aymara,84.1,3,0,casi_siempre,2,si,si,3,4,profesional,profesional,bajo,4,ambos_padres,si,no,3,no,3,1,45
+55,59,12,M,1ro_secundaria,periurbana,Cochabamba,fiscal,aymara,84.9,2,0,casi_siempre,4,no,si,2,2,comerciante,conductor,alto,3,solo_padre,si,no,1,si,5,4,57
+59,62,15,F,6to_secundaria,urbana,Santa Cruz,fiscal,aymara,79.3,5,0,casi_siempre,3,si,si,1,2,comerciante,obrero,medio,4,ambos_padres,si,no,2,no,4,1,69
+68,77,14,F,1ro_secundaria,periurbana,La Paz,particular,espanol,99.9,4,0,siempre,1,no,si,3,4,comerciante,comerciante,alto,6,ambos_padres,si,si,5,si,4,2,72
+62,51,15,M,2do_secundaria,periurbana,Beni,fiscal,espanol,62.8,2,1,siempre,4,si,si,4,1,ama_de_casa,comerciante,bajo,7,ambos_padres,no,si,4,no,4,2,51
+51,58,16,F,4to_secundaria,rural,Santa Cruz,particular,espanol,72.1,4,3,casi_siempre,4,si,no,2,4,obrero,profesional,alto,2,ambos_padres,si,no,4,no,1,4,50
+70,82,14,M,6to_secundaria,urbana,Cochabamba,particular,espanol,80.8,4,2,casi_siempre,3,si,no,2,3,comerciante,comerciante,alto,9,ambos_padres,si,si,3,no,4,1,75
+58,52,15,M,4to_secundaria,urbana,Cochabamba,fiscal,aymara,62.3,3,1,casi_siempre,1,si,no,2,0,comerciante,otro,medio,9,solo_padre,si,no,3,si,4,2,46
+67,56,15,F,2do_secundaria,urbana,Oruro,fiscal,guarani,79.9,3,1,siempre,4,si,no,3,2,obrero,comerciante,medio,2,ambos_padres,si,si,5,no,4,2,58
+52,49,13,M,2do_secundaria,rural,La Paz,particular,espanol,100.0,2,1,casi_siempre,4,si,no,1,3,comerciante,profesional,medio,7,ambos_padres,si,si,5,si,3,3,52
+29,34,16,M,3ro_secundaria,rural,Cochabamba,de_convenio,espanol,82.3,1,0,a_veces,4,si,si,2,0,comerciante,obrero,bajo,2,ambos_padres,no,no,2,no,2,1,41
+52,54,15,F,6to_secundaria,urbana,Santa Cruz,fiscal,espanol,84.8,4,2,a_veces,4,si,no,2,2,otro,profesional,medio,4,solo_padre,si,no,4,si,3,1,55
+67,61,17,F,4to_secundaria,urbana,Cochabamba,fiscal,espanol,66.9,5,1,casi_siempre,4,no,si,2,2,obrero,obrero,medio,8,tutores,no,si,2,no,5,1,59
+44,53,14,F,1ro_secundaria,urbana,Oruro,fiscal,espanol,74.6,3,1,casi_siempre,3,si,no,1,2,ama_de_casa,comerciante,bajo,2,solo_madre,no,no,2,si,3,3,54
+63,52,13,F,2do_secundaria,urbana,La Paz,particular,espanol,77.5,3,0,siempre,2,no,no,1,0,comerciante,conductor,medio,8,tutores,si,no,3,no,4,1,54
+69,57,15,F,1ro_secundaria,urbana,Oruro,particular,quechua,78.2,3,0,casi_siempre,4,si,si,2,4,otro,profesional,bajo,6,solo_madre,si,no,3,no,2,2,56
+71,76,12,M,4to_secundaria,urbana,La Paz,fiscal,espanol,97.4,4,0,casi_siempre,4,no,si,2,4,comerciante,obrero,bajo,8,tutores,si,si,5,si,1,1,71
+67,51,17,M,6to_secundaria,periurbana,La Paz,particular,aymara,88.7,4,2,siempre,4,no,si,2,4,comerciante,obrero,bajo,6,solo_madre,si,no,1,no,4,3,65
+62,60,12,F,5to_secundaria,rural,Tarija,fiscal,espanol,68.7,4,0,siempre,2,si,si,1,3,ama_de_casa,conductor,alto,4,ambos_padres,no,si,3,no,4,4,61
+46,71,16,M,5to_secundaria,rural,Santa Cruz,particular,aymara,85.0,4,0,casi_siempre,2,si,no,2,1,ama_de_casa,conductor,medio,7,ambos_padres,si,no,5,si,4,2,62
+54,55,15,F,2do_secundaria,urbana,Cochabamba,fiscal,espanol,88.0,3,4,casi_siempre,5,si,si,2,3,profesional,obrero,alto,3,solo_madre,si,si,5,no,3,2,63
+58,48,14,F,3ro_secundaria,periurbana,La Paz,fiscal,aymara,95.7,1,0,casi_siempre,4,no,no,1,0,profesional,profesional,medio,4,ambos_padres,si,si,2,no,4,1,44
+48,50,12,M,1ro_secundaria,rural,Santa Cruz,fiscal,quechua,100.0,2,0,siempre,5,si,no,2,0,otro,obrero,bajo,2,ambos_padres,si,si,2,si,3,1,44
+57,57,15,F,2do_secundaria,urbana,Santa Cruz,fiscal,espanol,69.8,4,0,a_veces,4,si,si,1,2,profesional,conductor,medio,4,ambos_padres,si,no,3,no,3,1,49
+52,56,15,F,3ro_secundaria,periurbana,Chuquisaca,fiscal,espanol,72.3,3,1,siempre,4,si,no,1,2,ama_de_casa,conductor,medio,9,tutores,si,si,2,si,4,2,58
+55,55,14,M,1ro_secundaria,urbana,Chuquisaca,fiscal,aymara,66.9,1,2,siempre,4,no,no,4,3,ama_de_casa,comerciante,bajo,9,ambos_padres,no,si,5,si,3,2,53
+69,59,17,F,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,79.2,2,0,casi_siempre,5,si,si,2,3,otro,profesional,medio,6,solo_madre,si,no,5,no,3,4,69
+44,56,14,M,5to_secundaria,urbana,Cochabamba,fiscal,espanol,87.6,4,2,nunca,3,no,si,3,2,comerciante,conductor,bajo,4,solo_madre,si,no,2,no,4,2,52
+52,53,14,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,93.8,1,0,casi_siempre,4,si,no,2,1,ama_de_casa,profesional,medio,4,tutores,no,no,1,no,4,2,50
+37,43,15,F,1ro_secundaria,periurbana,Santa Cruz,particular,quechua,81.1,2,2,casi_siempre,2,si,no,3,4,otro,profesional,medio,3,tutores,no,no,1,no,5,2,41
+55,50,13,F,2do_secundaria,urbana,La Paz,particular,aymara,78.2,3,1,a_veces,3,si,no,3,2,comerciante,profesional,bajo,6,solo_madre,si,si,5,no,3,2,52
+64,70,17,F,1ro_secundaria,urbana,Cochabamba,fiscal,espanol,83.8,4,2,siempre,4,si,no,2,2,ama_de_casa,obrero,bajo,5,ambos_padres,si,no,2,no,2,1,57
+62,58,14,F,2do_secundaria,urbana,La Paz,fiscal,espanol,72.0,4,0,siempre,3,si,si,2,1,obrero,otro,medio,5,ambos_padres,no,no,3,si,3,2,72
+54,55,12,F,5to_secundaria,rural,La Paz,fiscal,guarani,100.0,2,3,casi_siempre,2,si,no,2,3,otro,obrero,medio,6,ambos_padres,si,si,3,no,5,2,56
+75,62,14,M,5to_secundaria,urbana,La Paz,de_convenio,quechua,62.7,4,1,siempre,3,si,si,2,3,ama_de_casa,comerciante,bajo,5,solo_madre,si,no,3,no,4,3,65
+48,44,15,F,1ro_secundaria,periurbana,Cochabamba,de_convenio,aymara,84.2,2,0,nunca,3,si,no,4,1,obrero,comerciante,alto,2,solo_padre,si,no,1,si,4,4,51
+40,48,15,F,1ro_secundaria,periurbana,Oruro,fiscal,espanol,100.0,3,2,casi_siempre,2,si,si,3,1,comerciante,comerciante,bajo,5,solo_madre,si,no,2,no,1,1,50
+56,54,15,M,2do_secundaria,urbana,Cochabamba,de_convenio,espanol,82.1,4,0,a_veces,3,si,no,4,3,comerciante,obrero,medio,9,ambos_padres,si,si,5,si,4,1,55
+49,48,12,M,2do_secundaria,urbana,Cochabamba,particular,espanol,79.7,3,2,casi_siempre,5,si,si,1,2,otro,obrero,alto,2,ambos_padres,si,si,5,no,1,2,48
+53,53,14,F,3ro_secundaria,periurbana,La Paz,particular,quechua,77.7,4,0,siempre,3,si,no,3,1,otro,comerciante,bajo,6,ambos_padres,si,si,4,no,4,2,59
+54,61,16,F,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,79.8,4,1,siempre,2,si,si,4,4,ama_de_casa,obrero,bajo,5,ambos_padres,si,no,1,no,5,1,61
+48,46,12,F,3ro_secundaria,urbana,La Paz,fiscal,espanol,98.5,3,0,a_veces,1,si,no,1,1,ama_de_casa,obrero,bajo,5,ambos_padres,si,si,2,si,5,3,45
+36,38,16,F,1ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,55.5,1,0,casi_siempre,4,no,no,1,2,ama_de_casa,profesional,bajo,7,ambos_padres,no,no,3,no,4,4,46
+68,67,12,F,6to_secundaria,urbana,Pando,fiscal,espanol,100.0,3,0,casi_siempre,3,si,si,3,4,comerciante,profesional,bajo,8,solo_padre,si,no,2,si,4,4,68
+44,34,16,F,6to_secundaria,urbana,La Paz,fiscal,quechua,64.9,2,0,casi_siempre,4,si,si,2,2,ama_de_casa,otro,medio,2,ambos_padres,si,no,5,no,5,1,44
+59,51,14,F,6to_secundaria,urbana,La Paz,fiscal,espanol,78.8,2,0,siempre,4,no,si,3,2,comerciante,profesional,bajo,2,ambos_padres,si,si,3,no,4,3,63
+68,68,15,M,6to_secundaria,urbana,Cochabamba,fiscal,quechua,76.8,5,0,siempre,4,no,si,1,2,ama_de_casa,conductor,medio,4,tutores,si,no,1,no,2,3,66
+49,47,13,F,3ro_secundaria,periurbana,Beni,fiscal,aymara,89.1,3,1,casi_siempre,3,si,si,3,1,comerciante,obrero,alto,3,ambos_padres,no,no,5,no,4,2,51
+67,74,12,F,1ro_secundaria,periurbana,Oruro,fiscal,espanol,62.8,4,0,casi_siempre,4,si,no,1,4,ama_de_casa,conductor,alto,9,ambos_padres,si,no,5,no,3,2,75
+61,66,13,F,6to_secundaria,periurbana,Tarija,fiscal,quechua,87.5,3,0,casi_siempre,3,si,no,1,2,obrero,conductor,medio,5,ambos_padres,si,no,1,si,4,3,59
+44,53,13,F,5to_secundaria,periurbana,Cochabamba,de_convenio,guarani,100.0,4,1,a_veces,5,no,no,1,4,ama_de_casa,obrero,bajo,7,ambos_padres,si,si,3,si,4,2,52
+33,50,14,M,4to_secundaria,urbana,Chuquisaca,particular,guarani,65.6,3,0,casi_siempre,4,si,si,3,1,comerciante,conductor,medio,3,ambos_padres,si,no,2,no,4,2,45
+60,59,15,M,5to_secundaria,urbana,La Paz,fiscal,espanol,84.3,3,2,casi_siempre,3,no,no,3,1,obrero,otro,medio,8,ambos_padres,si,si,2,no,3,2,54
+50,53,15,M,1ro_secundaria,urbana,La Paz,fiscal,espanol,74.1,3,2,siempre,3,si,no,2,0,profesional,obrero,medio,8,ambos_padres,si,no,2,si,3,2,62
+63,54,16,M,1ro_secundaria,urbana,Potosi,fiscal,espanol,87.1,2,1,siempre,2,no,si,2,2,ama_de_casa,comerciante,bajo,9,ambos_padres,si,si,3,no,4,1,48
+59,73,15,M,4to_secundaria,rural,Tarija,fiscal,quechua,82.2,4,1,a_veces,4,no,si,4,2,ama_de_casa,profesional,alto,7,ambos_padres,no,si,5,no,5,4,58
+58,68,15,F,2do_secundaria,rural,La Paz,particular,quechua,74.3,2,2,casi_siempre,2,no,no,2,4,profesional,conductor,medio,3,solo_padre,si,no,3,si,4,2,68
+52,53,14,M,2do_secundaria,urbana,La Paz,fiscal,quechua,87.9,1,0,a_veces,4,si,no,3,2,comerciante,obrero,bajo,9,ambos_padres,si,no,1,no,3,2,56
+61,63,14,M,2do_secundaria,urbana,La Paz,fiscal,espanol,100.0,3,0,a_veces,3,no,no,2,4,profesional,comerciante,medio,9,solo_padre,si,si,3,no,5,1,56
+70,74,14,F,3ro_secundaria,urbana,La Paz,particular,espanol,79.7,2,0,siempre,4,si,no,2,1,comerciante,comerciante,medio,9,ambos_padres,si,si,2,si,5,2,72
+45,49,16,F,2do_secundaria,urbana,La Paz,fiscal,espanol,90.6,5,1,nunca,4,si,no,2,4,comerciante,obrero,alto,9,ambos_padres,si,no,4,si,3,1,58
+67,62,13,M,3ro_secundaria,urbana,Pando,fiscal,espanol,66.5,5,0,casi_siempre,4,si,si,2,3,comerciante,profesional,medio,5,solo_madre,si,no,3,no,1,1,64
+78,78,12,F,3ro_secundaria,urbana,Santa Cruz,fiscal,quechua,70.5,5,1,a_veces,4,si,si,3,3,profesional,obrero,medio,8,ambos_padres,si,si,2,no,4,2,87
+57,57,15,F,2do_secundaria,rural,Oruro,fiscal,espanol,87.7,3,4,siempre,2,si,si,2,3,otro,obrero,bajo,9,ambos_padres,si,si,2,no,5,2,48
+61,58,13,M,2do_secundaria,periurbana,Oruro,fiscal,espanol,99.8,1,2,casi_siempre,2,no,no,1,3,ama_de_casa,obrero,medio,7,solo_madre,si,no,4,si,5,2,60
+65,61,16,M,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,86.3,5,0,casi_siempre,4,si,si,4,2,comerciante,comerciante,medio,2,ambos_padres,no,no,2,no,5,1,70
+48,38,16,F,6to_secundaria,urbana,Oruro,fiscal,espanol,78.2,3,0,casi_siempre,3,no,no,2,1,ama_de_casa,comerciante,bajo,4,solo_madre,no,no,4,no,4,2,48
+61,62,12,F,4to_secundaria,urbana,Santa Cruz,particular,espanol,82.0,5,2,siempre,3,no,si,2,0,comerciante,comerciante,bajo,7,solo_padre,si,si,2,no,4,1,60
+47,58,13,F,3ro_secundaria,rural,Cochabamba,fiscal,espanol,67.0,5,1,siempre,1,si,si,4,4,obrero,profesional,medio,6,ambos_padres,si,no,2,no,1,4,54
+46,48,14,M,4to_secundaria,rural,Santa Cruz,particular,espanol,89.3,4,0,casi_siempre,3,si,no,2,2,comerciante,obrero,bajo,8,ambos_padres,no,si,3,si,3,2,51
+45,56,15,M,3ro_secundaria,rural,Santa Cruz,fiscal,espanol,92.6,2,0,siempre,1,si,no,1,3,otro,obrero,medio,9,ambos_padres,si,no,5,no,4,2,56
+63,57,13,F,1ro_secundaria,urbana,Potosi,fiscal,espanol,76.6,3,2,siempre,5,si,si,4,2,profesional,comerciante,bajo,8,tutores,si,no,5,si,4,1,62
+67,59,15,M,3ro_secundaria,periurbana,Chuquisaca,fiscal,quechua,76.4,4,1,siempre,3,si,no,2,1,otro,comerciante,bajo,9,solo_padre,si,si,2,si,4,1,67
+54,53,15,M,3ro_secundaria,urbana,Cochabamba,fiscal,espanol,85.2,3,2,siempre,3,no,si,2,1,profesional,comerciante,bajo,5,solo_padre,si,si,2,no,4,4,48
+51,49,14,F,4to_secundaria,periurbana,Oruro,fiscal,quechua,76.8,2,2,siempre,1,no,no,1,3,ama_de_casa,otro,alto,5,ambos_padres,si,si,1,no,3,1,48
+57,62,12,M,6to_secundaria,urbana,La Paz,fiscal,quechua,81.2,3,1,casi_siempre,4,no,si,3,2,ama_de_casa,obrero,alto,6,solo_madre,si,no,3,no,4,2,55
+74,66,16,F,1ro_secundaria,urbana,Oruro,particular,espanol,100.0,5,0,siempre,3,no,no,2,1,comerciante,conductor,alto,8,ambos_padres,no,si,3,no,2,2,66
+63,71,13,F,5to_secundaria,periurbana,Cochabamba,fiscal,aymara,79.0,4,0,casi_siempre,5,si,no,2,2,ama_de_casa,conductor,medio,9,ambos_padres,si,si,5,si,3,1,72
+63,75,16,M,5to_secundaria,urbana,La Paz,fiscal,espanol,77.7,3,0,siempre,5,si,si,4,0,comerciante,obrero,bajo,3,tutores,si,no,5,si,4,3,69
+51,52,14,F,6to_secundaria,urbana,Cochabamba,de_convenio,quechua,74.2,1,0,casi_siempre,3,no,no,3,2,comerciante,obrero,medio,4,ambos_padres,si,no,2,si,4,2,65
+61,67,15,M,5to_secundaria,urbana,Santa Cruz,fiscal,aymara,90.9,3,1,siempre,5,si,no,1,1,otro,comerciante,medio,3,tutores,si,no,3,no,5,1,64
+62,57,16,F,1ro_secundaria,urbana,La Paz,fiscal,aymara,79.8,5,1,siempre,5,si,no,2,3,comerciante,obrero,alto,6,ambos_padres,si,no,4,no,3,1,61
+45,49,16,M,2do_secundaria,urbana,Tarija,particular,espanol,74.2,2,2,a_veces,4,no,no,1,2,obrero,profesional,bajo,6,solo_madre,no,si,4,si,4,1,46
+57,66,14,M,1ro_secundaria,urbana,La Paz,fiscal,espanol,97.9,3,0,siempre,4,no,no,3,2,otro,conductor,medio,4,ambos_padres,si,no,1,no,3,3,60
+51,59,13,F,4to_secundaria,urbana,Tarija,fiscal,espanol,99.0,4,1,casi_siempre,3,no,no,0,0,obrero,comerciante,bajo,6,ambos_padres,si,si,2,si,3,2,56
+58,56,16,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,74.8,4,1,siempre,3,no,si,2,0,ama_de_casa,conductor,bajo,6,ambos_padres,si,no,3,no,5,1,62
+50,32,14,F,3ro_secundaria,rural,Cochabamba,fiscal,quechua,59.6,4,1,casi_siempre,1,no,no,3,2,comerciante,comerciante,medio,8,ambos_padres,no,si,2,no,4,1,43
+65,62,13,M,4to_secundaria,urbana,Cochabamba,fiscal,espanol,94.1,4,1,casi_siempre,2,si,si,4,2,comerciante,conductor,medio,7,ambos_padres,si,no,2,si,5,2,60
+67,61,17,M,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,73.8,3,0,siempre,5,no,no,2,2,comerciante,profesional,medio,9,solo_madre,si,no,1,no,3,2,58
+51,47,13,F,3ro_secundaria,urbana,Santa Cruz,de_convenio,quechua,91.5,2,0,casi_siempre,3,si,no,3,1,comerciante,obrero,medio,8,ambos_padres,no,no,3,no,5,2,48
+55,56,12,M,6to_secundaria,rural,Santa Cruz,particular,espanol,58.4,4,0,siempre,4,si,si,1,3,obrero,obrero,medio,4,ambos_padres,si,no,2,no,2,2,56
+81,75,12,M,2do_secundaria,periurbana,Cochabamba,fiscal,aymara,92.7,4,0,casi_siempre,4,si,no,3,4,comerciante,profesional,medio,5,ambos_padres,si,si,1,no,5,1,82
+70,61,15,F,2do_secundaria,urbana,Cochabamba,fiscal,quechua,67.5,4,0,casi_siempre,5,si,si,1,3,comerciante,obrero,alto,3,ambos_padres,si,no,2,si,3,2,57
+69,59,15,F,2do_secundaria,periurbana,Chuquisaca,particular,espanol,90.8,5,1,casi_siempre,5,no,no,2,0,otro,otro,alto,5,solo_madre,si,si,4,no,3,4,60
+49,45,14,F,4to_secundaria,periurbana,La Paz,fiscal,espanol,82.2,3,3,casi_siempre,3,si,si,3,2,ama_de_casa,comerciante,medio,5,solo_padre,si,no,4,no,4,1,48
+54,58,14,F,3ro_secundaria,periurbana,Cochabamba,fiscal,espanol,70.6,3,1,casi_siempre,1,si,si,1,1,comerciante,otro,bajo,7,ambos_padres,si,no,3,si,5,2,45
+42,40,14,M,6to_secundaria,periurbana,Cochabamba,fiscal,espanol,77.1,4,1,nunca,3,no,si,1,1,profesional,obrero,medio,3,ambos_padres,si,no,3,si,1,2,38
+48,47,15,F,3ro_secundaria,rural,Oruro,particular,aymara,90.2,3,0,casi_siempre,2,no,si,3,4,ama_de_casa,conductor,medio,5,solo_madre,si,si,5,no,3,2,46
+40,43,12,M,3ro_secundaria,rural,Oruro,fiscal,aymara,83.3,4,1,nunca,1,si,si,3,1,profesional,profesional,bajo,9,ambos_padres,si,si,2,si,5,1,41
+79,77,17,F,6to_secundaria,periurbana,Cochabamba,de_convenio,espanol,89.0,4,0,siempre,3,si,no,2,2,ama_de_casa,obrero,alto,4,ambos_padres,no,no,2,no,3,3,76
+50,55,13,M,1ro_secundaria,urbana,La Paz,fiscal,espanol,100.0,4,0,siempre,4,si,no,3,2,obrero,conductor,bajo,3,ambos_padres,no,no,2,no,3,2,53
+61,43,17,F,6to_secundaria,periurbana,La Paz,fiscal,espanol,63.2,3,0,casi_siempre,3,si,si,2,3,comerciante,profesional,alto,2,ambos_padres,si,no,2,no,3,2,50
+54,62,13,F,1ro_secundaria,rural,Cochabamba,fiscal,espanol,100.0,3,0,siempre,3,si,no,2,2,comerciante,obrero,medio,7,ambos_padres,si,si,2,no,3,1,61
+57,64,16,F,5to_secundaria,urbana,Cochabamba,fiscal,espanol,83.3,1,0,casi_siempre,4,no,no,2,0,comerciante,comerciante,medio,9,ambos_padres,si,si,5,si,5,1,68
+55,49,13,F,1ro_secundaria,rural,Chuquisaca,particular,espanol,71.2,3,0,siempre,3,si,si,1,2,ama_de_casa,comerciante,medio,5,solo_madre,si,no,3,si,4,1,61
+42,39,12,F,2do_secundaria,urbana,Cochabamba,de_convenio,espanol,66.0,1,0,siempre,1,no,no,4,2,ama_de_casa,obrero,alto,9,ambos_padres,si,si,3,no,4,3,33
+49,45,16,F,2do_secundaria,urbana,La Paz,fiscal,espanol,79.7,3,4,siempre,4,no,si,2,1,comerciante,obrero,medio,9,ambos_padres,no,no,5,no,5,1,49
+57,56,16,M,6to_secundaria,rural,Tarija,de_convenio,espanol,93.1,3,0,casi_siempre,4,si,si,2,2,comerciante,obrero,medio,6,ambos_padres,si,si,1,no,4,2,58
+44,47,14,M,2do_secundaria,urbana,Santa Cruz,particular,guarani,80.5,2,0,siempre,4,si,si,2,0,comerciante,comerciante,bajo,3,ambos_padres,si,no,2,no,2,2,47
+47,40,15,M,2do_secundaria,urbana,Santa Cruz,fiscal,quechua,100.0,3,0,casi_siempre,1,si,si,4,0,comerciante,profesional,medio,2,ambos_padres,si,si,3,si,3,2,46
+40,37,15,M,5to_secundaria,urbana,La Paz,fiscal,espanol,64.6,1,1,siempre,4,si,no,1,2,comerciante,profesional,bajo,6,solo_padre,si,no,3,si,3,2,42
+53,62,16,F,2do_secundaria,urbana,Cochabamba,fiscal,espanol,81.9,1,0,nunca,4,si,no,2,1,profesional,obrero,medio,9,ambos_padres,si,si,1,no,3,2,57
+53,52,14,F,4to_secundaria,urbana,Beni,fiscal,espanol,67.0,4,0,casi_siempre,3,no,si,2,2,ama_de_casa,conductor,medio,2,solo_madre,si,si,3,no,5,1,53
+47,58,15,F,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,86.4,3,0,siempre,4,no,no,2,3,ama_de_casa,conductor,medio,9,ambos_padres,no,si,3,si,4,1,50
+60,62,14,F,4to_secundaria,urbana,Cochabamba,fiscal,espanol,92.6,2,0,siempre,5,no,si,0,3,profesional,comerciante,bajo,5,solo_madre,si,si,3,si,3,2,59
+53,43,14,F,1ro_secundaria,rural,Santa Cruz,fiscal,aymara,77.0,3,0,a_veces,4,si,si,4,1,obrero,conductor,bajo,9,ambos_padres,si,si,3,si,4,2,51
+80,79,16,M,6to_secundaria,rural,Tarija,particular,espanol,50.7,4,0,siempre,4,si,si,4,1,ama_de_casa,obrero,medio,6,ambos_padres,si,no,2,si,4,1,79
+64,59,13,M,6to_secundaria,urbana,La Paz,particular,espanol,84.4,2,0,a_veces,5,si,no,2,1,comerciante,obrero,bajo,5,solo_padre,no,no,1,no,5,2,63
+54,54,13,M,3ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,87.2,3,0,siempre,4,si,si,3,2,comerciante,comerciante,bajo,6,ambos_padres,si,no,3,no,5,1,53
+63,63,15,M,5to_secundaria,urbana,Beni,fiscal,aymara,86.9,1,0,casi_siempre,3,si,si,4,3,comerciante,obrero,bajo,3,solo_padre,no,si,1,no,4,1,64
+53,54,15,F,4to_secundaria,urbana,La Paz,fiscal,aymara,96.8,1,2,casi_siempre,4,no,si,3,0,profesional,comerciante,alto,9,ambos_padres,si,no,5,no,4,1,57
+43,49,13,F,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,69.1,3,1,casi_siempre,3,no,no,1,4,ama_de_casa,profesional,medio,8,tutores,si,si,3,no,4,3,53
+44,55,14,F,2do_secundaria,rural,Santa Cruz,fiscal,espanol,90.2,3,0,casi_siempre,2,si,si,2,0,profesional,comerciante,medio,4,solo_madre,no,si,2,no,4,1,51
+59,61,17,F,4to_secundaria,rural,Santa Cruz,fiscal,espanol,96.3,3,0,a_veces,4,si,si,2,2,ama_de_casa,comerciante,bajo,8,tutores,si,no,4,si,2,1,59
+52,44,13,F,2do_secundaria,urbana,Cochabamba,fiscal,espanol,60.7,4,3,a_veces,5,si,si,2,3,comerciante,comerciante,bajo,4,ambos_padres,no,no,3,no,2,1,50
+66,64,15,M,2do_secundaria,urbana,Cochabamba,fiscal,espanol,85.8,5,0,casi_siempre,5,no,si,3,4,obrero,comerciante,medio,8,ambos_padres,si,no,2,si,4,1,60
+68,85,16,F,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,75.9,3,0,siempre,3,si,no,4,3,comerciante,comerciante,medio,2,solo_madre,si,no,4,si,3,2,74
+46,52,14,M,1ro_secundaria,urbana,La Paz,fiscal,espanol,81.0,3,1,siempre,3,si,si,4,3,ama_de_casa,obrero,bajo,7,solo_padre,no,no,4,si,1,1,54
+44,61,17,M,2do_secundaria,periurbana,Cochabamba,particular,espanol,86.2,4,0,a_veces,2,no,si,2,2,otro,comerciante,bajo,6,tutores,no,no,3,no,4,1,57
+54,62,16,M,2do_secundaria,urbana,La Paz,de_convenio,espanol,76.2,2,0,casi_siempre,5,si,no,1,3,obrero,obrero,bajo,5,ambos_padres,si,si,1,si,1,2,56
+60,61,14,M,6to_secundaria,periurbana,La Paz,fiscal,aymara,73.9,3,0,a_veces,5,si,si,4,1,profesional,comerciante,medio,7,solo_madre,no,si,3,si,4,1,61
+38,43,15,M,3ro_secundaria,urbana,Pando,fiscal,espanol,82.4,1,2,nunca,4,si,si,3,4,comerciante,otro,medio,3,ambos_padres,no,no,4,no,4,3,38
+59,56,15,M,2do_secundaria,rural,Cochabamba,fiscal,quechua,69.0,1,0,siempre,4,no,si,1,2,ama_de_casa,otro,bajo,3,ambos_padres,si,no,1,no,5,2,59
+49,43,15,F,5to_secundaria,periurbana,Beni,fiscal,espanol,69.0,5,1,casi_siempre,4,si,si,4,3,otro,comerciante,bajo,3,ambos_padres,si,no,2,no,4,1,49
+50,51,16,F,1ro_secundaria,urbana,La Paz,fiscal,espanol,90.2,4,4,a_veces,4,si,si,4,2,comerciante,obrero,bajo,4,ambos_padres,si,si,4,no,2,2,50
+57,65,14,M,5to_secundaria,periurbana,Santa Cruz,fiscal,espanol,68.2,4,0,casi_siempre,1,si,si,2,2,obrero,comerciante,alto,5,tutores,no,si,1,si,4,1,59
+44,42,14,M,4to_secundaria,rural,La Paz,de_convenio,quechua,90.0,3,0,nunca,3,si,no,2,2,comerciante,otro,bajo,3,ambos_padres,si,no,4,si,5,2,44
+53,57,13,F,1ro_secundaria,urbana,Oruro,fiscal,espanol,87.6,2,0,siempre,4,si,no,2,3,comerciante,obrero,medio,3,solo_madre,no,no,3,no,5,2,54
+65,65,12,M,4to_secundaria,urbana,Oruro,particular,espanol,61.3,2,0,siempre,4,si,si,1,1,otro,comerciante,medio,8,ambos_padres,no,si,3,no,3,1,65
+45,42,12,F,6to_secundaria,rural,La Paz,fiscal,espanol,73.9,2,0,a_veces,3,si,si,2,0,comerciante,profesional,medio,2,ambos_padres,si,si,1,no,3,2,43
+73,64,16,F,2do_secundaria,urbana,Tarija,fiscal,espanol,96.3,3,2,casi_siempre,5,si,si,3,1,ama_de_casa,comerciante,bajo,6,ambos_padres,si,no,4,no,5,3,73
+53,46,15,M,3ro_secundaria,urbana,La Paz,fiscal,guarani,70.2,4,1,siempre,2,no,si,0,1,ama_de_casa,profesional,bajo,6,ambos_padres,no,si,2,no,3,4,56
+60,55,15,M,5to_secundaria,urbana,Santa Cruz,fiscal,espanol,76.4,4,1,siempre,3,si,no,2,4,comerciante,obrero,medio,9,ambos_padres,si,no,3,no,4,2,53
+62,53,15,M,4to_secundaria,rural,Chuquisaca,fiscal,espanol,87.5,2,0,casi_siempre,4,no,si,2,1,ama_de_casa,obrero,medio,6,solo_madre,si,no,3,si,3,2,57
+73,61,16,M,2do_secundaria,periurbana,Potosi,fiscal,espanol,91.4,5,2,nunca,4,si,no,2,4,comerciante,profesional,medio,7,tutores,si,si,4,si,1,1,60
+44,55,14,M,5to_secundaria,rural,Beni,fiscal,aymara,79.0,4,3,nunca,4,si,si,4,2,comerciante,comerciante,medio,8,ambos_padres,si,si,5,no,3,1,49
+51,48,16,F,5to_secundaria,urbana,Cochabamba,fiscal,espanol,74.8,3,2,casi_siempre,3,si,si,2,1,profesional,comerciante,bajo,8,ambos_padres,si,no,3,si,3,2,62
+52,55,14,M,6to_secundaria,urbana,La Paz,fiscal,quechua,99.1,3,0,casi_siempre,2,si,no,2,3,comerciante,comerciante,alto,2,ambos_padres,no,si,2,si,4,2,53
+48,45,17,F,6to_secundaria,periurbana,La Paz,de_convenio,aymara,100.0,3,1,nunca,4,si,no,3,2,otro,conductor,medio,4,solo_madre,no,no,5,si,5,4,48
+46,57,15,F,4to_secundaria,periurbana,Santa Cruz,fiscal,espanol,93.7,2,0,casi_siempre,4,no,si,2,2,ama_de_casa,comerciante,bajo,7,ambos_padres,si,si,3,si,3,2,57
+47,55,13,M,2do_secundaria,urbana,Oruro,fiscal,espanol,83.0,3,0,nunca,2,si,si,1,2,comerciante,obrero,alto,2,ambos_padres,si,no,2,si,5,2,46
+75,76,15,M,3ro_secundaria,urbana,La Paz,fiscal,espanol,72.3,4,0,siempre,4,si,no,2,3,ama_de_casa,profesional,medio,3,ambos_padres,si,si,1,si,2,2,68
+54,55,15,M,4to_secundaria,urbana,Santa Cruz,particular,aymara,72.0,1,1,casi_siempre,3,no,si,1,1,profesional,comerciante,medio,5,tutores,si,si,4,no,4,3,48
+42,41,13,M,5to_secundaria,periurbana,Cochabamba,fiscal,espanol,88.3,2,1,nunca,4,no,si,1,4,otro,obrero,medio,7,ambos_padres,si,no,2,no,2,2,38
+48,42,15,F,5to_secundaria,rural,Cochabamba,fiscal,espanol,87.0,1,0,casi_siempre,4,si,si,2,4,obrero,obrero,alto,7,ambos_padres,si,si,3,no,5,2,32
+56,65,14,M,1ro_secundaria,periurbana,Santa Cruz,fiscal,quechua,98.8,1,0,casi_siempre,2,si,si,2,2,comerciante,profesional,medio,3,tutores,si,si,3,no,4,1,61
+60,58,12,F,2do_secundaria,rural,Cochabamba,fiscal,espanol,89.8,4,0,siempre,1,si,si,4,1,comerciante,obrero,bajo,3,solo_madre,si,si,2,si,4,3,71
+76,76,17,M,1ro_secundaria,urbana,Oruro,fiscal,espanol,64.0,4,0,casi_siempre,4,si,si,2,3,obrero,obrero,bajo,5,solo_madre,si,no,3,si,5,1,74
+71,73,15,M,6to_secundaria,rural,La Paz,de_convenio,espanol,94.6,3,0,casi_siempre,4,no,si,2,0,otro,profesional,alto,6,ambos_padres,no,si,1,si,4,3,61
+55,51,16,F,3ro_secundaria,rural,Oruro,particular,espanol,70.0,1,0,siempre,4,si,si,2,0,otro,obrero,bajo,7,tutores,si,si,3,no,5,2,50
+55,61,15,F,4to_secundaria,urbana,La Paz,fiscal,espanol,77.4,3,1,casi_siempre,4,si,no,0,1,comerciante,obrero,medio,2,solo_madre,no,no,3,no,4,2,55
+78,80,14,M,5to_secundaria,rural,La Paz,fiscal,espanol,85.0,3,0,siempre,4,si,si,3,2,otro,comerciante,medio,4,solo_padre,si,si,3,si,5,2,72
+66,74,15,M,2do_secundaria,urbana,Santa Cruz,fiscal,aymara,100.0,2,0,casi_siempre,5,si,no,1,4,ama_de_casa,obrero,medio,3,solo_madre,si,no,4,si,4,2,72
+48,47,15,F,5to_secundaria,rural,Potosi,fiscal,espanol,100.0,3,0,casi_siempre,3,si,no,4,3,ama_de_casa,comerciante,medio,3,solo_madre,si,no,4,no,2,1,53
+42,35,17,M,6to_secundaria,rural,La Paz,particular,aymara,89.3,3,3,nunca,3,si,no,1,3,ama_de_casa,comerciante,alto,4,ambos_padres,si,no,4,no,4,3,34
+43,43,13,M,1ro_secundaria,periurbana,Cochabamba,fiscal,espanol,79.8,3,1,casi_siempre,3,si,no,2,2,ama_de_casa,obrero,bajo,2,ambos_padres,si,si,1,no,2,2,49
+56,56,16,F,1ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,88.4,3,1,siempre,2,no,si,1,2,profesional,conductor,bajo,9,solo_madre,si,si,2,si,4,1,63
+59,58,17,M,4to_secundaria,urbana,La Paz,fiscal,quechua,92.7,1,0,siempre,3,si,no,4,2,obrero,conductor,bajo,3,ambos_padres,si,no,3,si,4,1,67
+54,55,15,F,2do_secundaria,urbana,Oruro,particular,espanol,78.2,3,1,casi_siempre,3,si,si,2,4,profesional,comerciante,alto,4,ambos_padres,si,si,5,no,4,2,71
+61,51,17,F,6to_secundaria,urbana,Oruro,fiscal,guarani,100.0,3,0,casi_siempre,5,si,si,2,0,profesional,profesional,medio,8,ambos_padres,si,no,4,no,1,2,53
+46,52,14,F,2do_secundaria,periurbana,La Paz,fiscal,aymara,84.8,3,1,siempre,4,no,si,1,4,comerciante,obrero,bajo,3,solo_madre,si,no,4,no,3,2,65
+61,75,17,F,4to_secundaria,periurbana,Cochabamba,fiscal,espanol,88.0,4,2,siempre,4,si,no,3,2,profesional,comerciante,alto,6,ambos_padres,si,no,2,no,4,2,67
+62,63,15,F,6to_secundaria,rural,Oruro,fiscal,espanol,90.0,4,1,a_veces,3,no,si,1,2,comerciante,conductor,alto,6,solo_padre,no,si,3,no,5,2,58
+50,55,12,F,6to_secundaria,urbana,Cochabamba,de_convenio,espanol,87.1,2,2,casi_siempre,1,si,si,4,3,obrero,obrero,alto,3,solo_madre,si,si,3,no,3,4,55
+52,56,17,F,1ro_secundaria,rural,Santa Cruz,fiscal,espanol,92.1,1,1,casi_siempre,1,si,si,1,2,profesional,otro,alto,8,ambos_padres,si,si,2,si,3,2,51
+49,55,14,M,1ro_secundaria,rural,La Paz,fiscal,espanol,74.6,3,0,siempre,3,si,si,1,4,profesional,comerciante,bajo,3,ambos_padres,si,si,1,si,4,3,56
+47,52,14,M,1ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,75.3,1,2,a_veces,2,no,si,0,4,comerciante,comerciante,medio,9,ambos_padres,no,no,5,no,4,1,42
+50,52,15,F,5to_secundaria,urbana,La Paz,particular,espanol,68.8,3,0,a_veces,4,si,si,2,2,obrero,conductor,medio,9,ambos_padres,si,no,2,si,3,2,50
+62,62,13,F,3ro_secundaria,urbana,Potosi,fiscal,espanol,87.3,5,0,siempre,5,si,no,2,1,ama_de_casa,obrero,alto,6,ambos_padres,si,no,2,no,3,1,70
+55,51,14,M,1ro_secundaria,urbana,Cochabamba,fiscal,aymara,91.3,3,0,nunca,5,si,si,1,2,comerciante,conductor,medio,9,ambos_padres,si,no,1,no,3,2,53
+64,62,16,F,3ro_secundaria,periurbana,Cochabamba,fiscal,quechua,87.5,3,0,casi_siempre,4,si,no,3,4,profesional,comerciante,medio,8,tutores,si,no,5,no,5,3,64
+58,62,12,M,3ro_secundaria,periurbana,Potosi,fiscal,espanol,100.0,3,0,casi_siempre,2,si,si,2,1,comerciante,obrero,medio,9,ambos_padres,si,si,3,no,2,1,64
+47,49,13,F,2do_secundaria,rural,La Paz,particular,aymara,81.9,3,0,casi_siempre,5,si,no,2,2,obrero,obrero,bajo,3,solo_madre,si,no,3,no,3,1,56
+65,63,12,F,4to_secundaria,urbana,Cochabamba,particular,espanol,90.0,3,0,casi_siempre,5,no,no,2,2,comerciante,comerciante,medio,8,ambos_padres,si,si,5,no,1,3,53
+59,63,14,F,5to_secundaria,urbana,Cochabamba,fiscal,espanol,68.9,5,1,casi_siempre,2,no,si,2,3,comerciante,obrero,alto,2,solo_madre,si,no,2,no,3,1,65
+59,64,16,M,3ro_secundaria,periurbana,Cochabamba,fiscal,espanol,77.4,3,0,a_veces,4,si,si,2,1,obrero,obrero,alto,2,ambos_padres,si,no,3,no,4,2,60
+64,69,16,F,5to_secundaria,rural,Tarija,de_convenio,espanol,90.3,5,0,casi_siempre,3,si,no,1,3,comerciante,comerciante,bajo,5,solo_madre,si,si,1,no,3,2,65
+88,80,17,M,2do_secundaria,rural,Santa Cruz,fiscal,espanol,92.2,5,1,siempre,4,si,si,1,4,comerciante,profesional,bajo,2,solo_madre,no,no,2,si,2,3,84
+41,36,15,M,1ro_secundaria,rural,La Paz,fiscal,aymara,78.5,2,0,siempre,5,no,si,4,1,comerciante,obrero,bajo,7,solo_madre,no,si,4,no,4,1,35
+44,41,13,M,6to_secundaria,urbana,Santa Cruz,fiscal,guarani,81.1,1,1,a_veces,1,no,no,4,1,ama_de_casa,obrero,medio,8,ambos_padres,si,si,4,no,1,1,37
+46,48,17,F,3ro_secundaria,periurbana,Santa Cruz,fiscal,espanol,63.8,2,1,a_veces,5,si,si,2,4,profesional,conductor,alto,7,solo_madre,si,no,2,no,2,2,38
+41,31,16,M,4to_secundaria,rural,Tarija,fiscal,quechua,77.7,1,2,casi_siempre,4,no,no,2,1,ama_de_casa,profesional,bajo,7,ambos_padres,no,si,2,si,5,4,35
+50,60,15,M,6to_secundaria,urbana,Cochabamba,particular,espanol,92.7,1,1,casi_siempre,5,si,si,2,3,obrero,profesional,medio,3,ambos_padres,si,no,3,no,4,2,62
+51,55,15,F,2do_secundaria,urbana,Santa Cruz,particular,espanol,88.9,4,0,casi_siempre,3,no,si,2,2,profesional,otro,alto,3,ambos_padres,si,no,1,no,5,1,54
+54,56,17,F,5to_secundaria,urbana,Santa Cruz,fiscal,quechua,88.0,1,1,siempre,4,si,no,0,1,ama_de_casa,otro,medio,4,ambos_padres,si,si,2,no,5,2,48
+37,49,15,F,1ro_secundaria,urbana,Cochabamba,fiscal,espanol,82.6,3,0,nunca,1,si,si,1,4,profesional,comerciante,medio,8,ambos_padres,si,no,2,no,4,4,43
+62,56,14,F,5to_secundaria,periurbana,Cochabamba,fiscal,espanol,82.1,4,0,nunca,3,no,no,3,2,profesional,conductor,medio,7,solo_madre,no,si,2,no,2,3,50
+45,48,15,M,4to_secundaria,urbana,La Paz,fiscal,espanol,74.1,1,1,casi_siempre,1,si,si,3,2,ama_de_casa,comerciante,medio,7,ambos_padres,si,si,4,si,4,4,41
+64,62,12,F,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,90.4,4,0,siempre,5,no,si,0,2,ama_de_casa,comerciante,bajo,2,ambos_padres,si,si,2,no,5,1,64
+51,51,14,F,4to_secundaria,urbana,Cochabamba,fiscal,espanol,87.1,2,1,a_veces,4,si,si,1,2,comerciante,profesional,medio,6,ambos_padres,si,no,2,si,4,1,46
+50,46,14,M,5to_secundaria,periurbana,Beni,de_convenio,espanol,87.9,2,2,siempre,5,si,no,1,1,profesional,profesional,medio,8,solo_madre,no,no,3,no,4,2,54
+67,76,13,M,5to_secundaria,urbana,La Paz,particular,espanol,75.7,4,2,casi_siempre,5,si,no,3,2,profesional,conductor,alto,6,ambos_padres,si,si,4,no,3,3,70
+41,42,12,M,6to_secundaria,periurbana,Santa Cruz,fiscal,espanol,56.2,3,2,siempre,2,si,no,0,4,comerciante,obrero,medio,8,ambos_padres,si,no,2,no,5,1,44
+61,66,13,M,4to_secundaria,urbana,Beni,fiscal,espanol,95.2,4,0,siempre,3,si,no,1,1,profesional,otro,medio,8,solo_madre,si,no,1,no,4,1,63
+47,38,15,F,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,76.3,4,0,casi_siempre,1,no,si,3,2,profesional,obrero,bajo,5,ambos_padres,no,no,2,no,5,3,48
+47,56,16,F,4to_secundaria,urbana,Potosi,de_convenio,aymara,71.6,4,1,casi_siempre,2,no,si,1,2,profesional,profesional,medio,4,ambos_padres,si,no,4,si,3,1,56
+42,53,17,F,1ro_secundaria,urbana,Potosi,fiscal,espanol,90.3,2,0,casi_siempre,2,si,si,3,3,obrero,obrero,bajo,6,ambos_padres,si,no,3,si,3,2,52
+57,54,14,F,5to_secundaria,urbana,Cochabamba,fiscal,espanol,77.3,2,1,casi_siempre,3,si,si,1,1,comerciante,otro,bajo,5,solo_madre,si,si,4,no,3,2,56
+53,53,15,M,2do_secundaria,urbana,Santa Cruz,fiscal,espanol,94.7,4,1,siempre,3,si,si,1,4,obrero,obrero,medio,2,solo_madre,si,si,5,no,4,2,53
+70,69,17,F,1ro_secundaria,rural,La Paz,particular,espanol,89.4,4,1,siempre,2,si,si,1,2,profesional,conductor,alto,4,ambos_padres,si,no,4,no,3,3,70
+73,84,13,M,1ro_secundaria,periurbana,Santa Cruz,particular,espanol,90.2,5,0,siempre,2,si,si,3,1,obrero,otro,bajo,4,ambos_padres,si,no,3,si,2,2,74
+44,36,15,F,1ro_secundaria,urbana,La Paz,fiscal,espanol,65.6,3,0,siempre,2,si,si,4,0,comerciante,comerciante,medio,7,ambos_padres,no,no,3,si,5,2,43
+52,59,16,M,6to_secundaria,urbana,Santa Cruz,particular,guarani,96.5,3,0,casi_siempre,5,si,no,3,1,ama_de_casa,obrero,alto,8,solo_madre,si,si,1,si,1,2,56
+79,67,12,F,2do_secundaria,rural,Santa Cruz,fiscal,quechua,85.1,4,0,a_veces,4,si,no,2,2,comerciante,conductor,bajo,9,solo_padre,no,no,5,si,5,2,67
+74,70,16,M,4to_secundaria,periurbana,Cochabamba,fiscal,espanol,77.6,3,2,siempre,5,si,si,3,2,comerciante,otro,medio,8,ambos_padres,si,si,2,no,3,2,66
+61,60,16,M,6to_secundaria,urbana,La Paz,particular,espanol,83.7,5,0,casi_siempre,3,no,no,1,3,profesional,comerciante,medio,3,ambos_padres,si,no,2,si,5,1,63
+56,53,12,M,5to_secundaria,periurbana,Chuquisaca,particular,espanol,60.7,4,0,siempre,3,no,no,2,2,comerciante,obrero,medio,8,solo_madre,si,si,3,no,4,1,61
+49,51,12,F,3ro_secundaria,periurbana,La Paz,fiscal,espanol,86.9,3,0,casi_siempre,4,no,si,4,1,obrero,obrero,bajo,8,solo_padre,no,no,2,si,5,1,57
+60,52,12,F,6to_secundaria,periurbana,La Paz,fiscal,espanol,69.6,4,1,a_veces,3,no,si,0,2,profesional,comerciante,medio,8,solo_padre,si,si,3,si,5,1,49
+53,61,14,M,3ro_secundaria,urbana,La Paz,particular,aymara,65.8,4,1,siempre,3,si,si,1,3,profesional,obrero,medio,7,solo_madre,si,no,3,no,1,2,64
+29,23,15,F,5to_secundaria,urbana,Pando,particular,espanol,63.7,2,0,a_veces,3,si,no,1,1,ama_de_casa,profesional,medio,2,solo_padre,no,si,3,si,2,3,28
+50,57,15,F,2do_secundaria,urbana,Pando,particular,aymara,95.4,5,0,siempre,2,si,no,0,1,otro,profesional,bajo,8,ambos_padres,no,no,4,si,3,3,59
+52,50,13,F,3ro_secundaria,rural,Santa Cruz,fiscal,espanol,74.4,3,0,siempre,3,si,si,1,0,obrero,profesional,medio,9,ambos_padres,no,si,2,si,4,3,47
+64,60,17,F,1ro_secundaria,periurbana,Potosi,de_convenio,espanol,100.0,4,0,siempre,3,si,si,2,3,obrero,obrero,bajo,7,ambos_padres,si,si,3,si,5,2,65
+61,62,14,M,6to_secundaria,urbana,La Paz,de_convenio,espanol,75.6,3,1,siempre,4,no,si,2,2,comerciante,profesional,medio,9,solo_madre,si,no,3,no,4,2,63
+44,37,12,M,3ro_secundaria,rural,Pando,fiscal,espanol,61.5,4,1,casi_siempre,1,no,si,4,2,comerciante,obrero,bajo,4,ambos_padres,si,si,3,si,4,2,35
+50,52,14,F,5to_secundaria,rural,La Paz,particular,aymara,68.6,3,0,siempre,2,no,si,3,3,ama_de_casa,profesional,alto,7,ambos_padres,no,si,4,no,3,1,55
+54,43,15,F,1ro_secundaria,rural,La Paz,fiscal,espanol,96.8,1,0,casi_siempre,4,si,si,2,3,comerciante,comerciante,medio,8,ambos_padres,si,no,2,no,5,1,54
+45,47,14,F,3ro_secundaria,rural,La Paz,fiscal,espanol,80.1,5,4,casi_siempre,2,no,no,2,2,ama_de_casa,comerciante,bajo,5,ambos_padres,si,no,3,no,5,2,45
+44,39,13,F,5to_secundaria,rural,Santa Cruz,fiscal,aymara,75.4,1,0,casi_siempre,3,no,si,2,4,comerciante,comerciante,bajo,7,solo_padre,si,no,2,si,3,4,49
+63,58,13,M,2do_secundaria,urbana,Oruro,fiscal,aymara,83.9,3,1,casi_siempre,5,si,si,2,1,profesional,obrero,bajo,6,ambos_padres,si,si,5,no,4,1,58
+66,67,16,F,5to_secundaria,rural,Cochabamba,fiscal,quechua,88.0,5,0,casi_siempre,2,si,si,2,1,comerciante,conductor,alto,2,ambos_padres,no,si,2,si,2,1,70
+67,59,17,M,2do_secundaria,rural,Pando,particular,aymara,95.4,5,0,casi_siempre,2,no,si,2,1,comerciante,comerciante,alto,2,solo_madre,no,no,4,no,4,3,50
+54,55,14,F,1ro_secundaria,urbana,Cochabamba,fiscal,espanol,99.4,3,0,casi_siempre,3,si,si,2,0,obrero,comerciante,medio,4,ambos_padres,no,no,1,no,4,1,67
+58,50,14,M,5to_secundaria,urbana,La Paz,fiscal,aymara,77.7,3,0,siempre,3,si,no,2,2,ama_de_casa,obrero,medio,7,solo_madre,si,si,2,si,2,3,63
+41,48,15,F,4to_secundaria,rural,Cochabamba,de_convenio,quechua,66.1,3,3,a_veces,3,si,si,2,4,obrero,profesional,medio,9,solo_madre,no,si,3,no,3,3,45
+45,57,15,F,6to_secundaria,urbana,Santa Cruz,fiscal,aymara,77.0,2,0,siempre,4,si,no,2,0,ama_de_casa,otro,alto,9,tutores,si,no,4,no,3,4,41
+66,80,14,M,4to_secundaria,rural,Potosi,fiscal,quechua,85.1,3,0,siempre,2,no,si,4,1,ama_de_casa,obrero,medio,4,solo_padre,si,si,3,no,4,2,72
+64,61,17,M,4to_secundaria,urbana,Cochabamba,fiscal,espanol,70.4,4,0,siempre,4,no,no,3,2,ama_de_casa,profesional,medio,4,ambos_padres,si,no,5,si,4,2,53
+68,70,15,F,4to_secundaria,urbana,Santa Cruz,fiscal,quechua,70.5,4,0,casi_siempre,3,si,no,1,4,profesional,profesional,medio,5,ambos_padres,si,no,3,no,1,2,69
+56,50,14,F,6to_secundaria,urbana,La Paz,fiscal,espanol,86.1,4,0,siempre,2,si,si,4,2,comerciante,obrero,medio,3,ambos_padres,si,si,3,no,4,2,59
+62,68,15,M,4to_secundaria,urbana,Santa Cruz,particular,espanol,81.4,4,0,nunca,4,si,si,2,2,obrero,comerciante,bajo,4,ambos_padres,si,no,1,si,4,2,58
+34,43,17,F,2do_secundaria,periurbana,Chuquisaca,fiscal,espanol,82.4,1,1,siempre,3,si,si,4,0,comerciante,comerciante,medio,3,ambos_padres,no,no,4,no,3,1,47
+56,51,16,F,5to_secundaria,periurbana,La Paz,particular,aymara,72.9,3,0,nunca,3,si,no,3,1,ama_de_casa,comerciante,medio,9,ambos_padres,si,no,2,si,2,2,56
+45,53,12,M,1ro_secundaria,urbana,Potosi,fiscal,espanol,79.2,1,0,siempre,2,si,si,2,4,profesional,conductor,medio,3,solo_padre,si,si,4,si,4,2,54
+57,54,14,M,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,70.9,3,2,siempre,3,si,no,0,4,ama_de_casa,obrero,bajo,2,ambos_padres,si,si,5,no,5,3,54
+46,46,14,F,4to_secundaria,urbana,La Paz,fiscal,espanol,92.7,3,0,casi_siempre,3,si,si,2,0,obrero,comerciante,medio,9,ambos_padres,si,no,5,no,3,3,41
+67,67,14,F,1ro_secundaria,urbana,Beni,particular,aymara,94.4,4,3,a_veces,4,no,si,2,4,ama_de_casa,obrero,medio,6,ambos_padres,si,no,3,no,3,2,70
+40,37,15,F,1ro_secundaria,periurbana,Cochabamba,fiscal,espanol,59.8,3,0,siempre,1,si,si,2,2,comerciante,profesional,medio,9,ambos_padres,si,no,3,no,3,1,40
+40,48,16,F,4to_secundaria,urbana,Cochabamba,fiscal,quechua,70.8,2,2,casi_siempre,3,no,no,2,4,profesional,obrero,bajo,6,tutores,si,si,4,si,4,3,38
+37,33,16,M,2do_secundaria,urbana,La Paz,fiscal,aymara,64.0,2,1,siempre,3,no,si,1,2,otro,comerciante,medio,7,ambos_padres,si,no,1,si,3,2,44
+38,36,17,M,1ro_secundaria,urbana,La Paz,fiscal,espanol,74.2,4,2,a_veces,4,si,no,3,2,comerciante,obrero,medio,5,solo_madre,no,si,3,no,3,3,51
+44,38,13,M,5to_secundaria,urbana,Potosi,fiscal,espanol,81.0,3,4,a_veces,3,no,si,4,2,obrero,otro,medio,5,ambos_padres,si,no,1,si,4,4,41
+69,69,16,M,5to_secundaria,urbana,Santa Cruz,fiscal,quechua,64.6,2,0,siempre,4,no,no,2,2,ama_de_casa,comerciante,medio,6,ambos_padres,si,no,3,no,4,1,77
+59,49,16,F,2do_secundaria,urbana,Tarija,fiscal,aymara,70.9,1,3,siempre,4,no,si,1,1,obrero,profesional,medio,7,ambos_padres,si,no,2,no,3,3,50
+64,56,14,F,6to_secundaria,rural,La Paz,particular,quechua,70.0,4,0,siempre,5,si,no,2,0,profesional,comerciante,alto,9,solo_madre,si,no,2,si,3,1,58
+56,50,16,M,3ro_secundaria,rural,La Paz,fiscal,espanol,84.5,1,0,casi_siempre,3,si,si,0,2,ama_de_casa,comerciante,bajo,8,ambos_padres,si,si,2,si,4,2,48
+63,62,13,M,2do_secundaria,rural,La Paz,fiscal,aymara,82.8,4,0,siempre,3,si,si,4,3,ama_de_casa,profesional,alto,6,ambos_padres,no,no,3,no,1,2,70
+59,51,16,F,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,73.3,4,0,casi_siempre,4,no,si,1,1,ama_de_casa,conductor,medio,9,ambos_padres,si,no,3,no,2,1,51
+52,46,15,F,3ro_secundaria,urbana,Chuquisaca,fiscal,espanol,84.1,1,0,casi_siempre,5,si,no,2,2,comerciante,otro,bajo,7,solo_madre,si,no,1,no,5,3,54
+50,62,14,F,4to_secundaria,urbana,Santa Cruz,particular,aymara,75.4,1,1,siempre,5,si,si,2,4,ama_de_casa,comerciante,bajo,7,solo_madre,si,no,3,no,2,1,52
+66,60,15,F,5to_secundaria,periurbana,Cochabamba,fiscal,espanol,78.7,5,0,casi_siempre,3,si,si,2,1,profesional,obrero,bajo,7,ambos_padres,no,no,2,no,4,1,60
+52,51,15,F,1ro_secundaria,rural,Potosi,fiscal,quechua,100.0,3,1,casi_siempre,2,si,si,3,2,otro,obrero,medio,7,ambos_padres,si,no,3,si,5,2,58
+51,49,13,F,4to_secundaria,urbana,Oruro,particular,espanol,98.1,3,2,casi_siempre,3,no,no,3,2,ama_de_casa,obrero,medio,2,solo_padre,si,no,3,si,3,3,48
+65,63,12,M,5to_secundaria,urbana,La Paz,fiscal,aymara,66.4,4,0,siempre,4,si,si,1,4,comerciante,profesional,medio,9,solo_madre,si,si,3,no,3,4,62
+65,67,14,M,2do_secundaria,periurbana,Oruro,fiscal,espanol,92.0,5,0,casi_siempre,3,si,si,0,1,comerciante,comerciante,medio,2,solo_madre,si,no,4,si,4,3,70
+58,66,15,M,4to_secundaria,rural,Cochabamba,fiscal,espanol,91.7,5,0,siempre,3,si,no,1,3,otro,obrero,medio,6,solo_madre,no,no,2,si,5,2,71
+60,58,16,F,5to_secundaria,rural,La Paz,particular,aymara,68.2,4,0,casi_siempre,4,si,no,4,3,comerciante,profesional,bajo,7,solo_madre,si,si,4,no,5,2,62
+78,66,17,F,1ro_secundaria,periurbana,La Paz,de_convenio,espanol,91.8,3,0,siempre,3,si,si,4,4,comerciante,conductor,bajo,4,ambos_padres,si,no,3,no,4,1,66
+58,63,15,F,4to_secundaria,rural,Cochabamba,particular,espanol,100.0,1,0,siempre,5,si,no,2,3,comerciante,conductor,medio,7,solo_padre,si,no,3,si,2,1,56
+57,53,16,M,6to_secundaria,urbana,Cochabamba,fiscal,guarani,68.5,4,0,a_veces,3,si,no,2,2,ama_de_casa,comerciante,bajo,4,tutores,si,no,3,no,4,2,53
+46,56,14,M,5to_secundaria,rural,Cochabamba,de_convenio,espanol,71.0,3,3,nunca,3,si,si,3,2,ama_de_casa,comerciante,bajo,2,ambos_padres,no,no,1,no,3,2,52
+64,50,16,M,4to_secundaria,rural,La Paz,fiscal,guarani,94.2,3,1,a_veces,3,si,si,1,4,comerciante,otro,medio,7,ambos_padres,si,si,3,si,4,2,52
+68,67,13,M,1ro_secundaria,rural,Oruro,fiscal,espanol,85.3,5,0,casi_siempre,4,no,no,4,2,ama_de_casa,obrero,medio,3,tutores,si,no,3,no,1,3,69
+66,74,14,F,4to_secundaria,urbana,Chuquisaca,particular,espanol,88.6,2,1,siempre,2,si,si,2,0,comerciante,conductor,alto,6,ambos_padres,si,si,2,si,3,2,67
+45,48,15,F,4to_secundaria,urbana,Oruro,fiscal,quechua,86.1,3,0,nunca,2,si,no,2,4,ama_de_casa,comerciante,alto,7,solo_padre,si,no,1,no,4,1,41
+51,53,12,F,6to_secundaria,urbana,Cochabamba,fiscal,quechua,86.7,1,0,siempre,5,si,no,2,3,comerciante,obrero,medio,5,ambos_padres,si,no,1,si,4,1,50
+48,47,16,F,5to_secundaria,urbana,La Paz,fiscal,espanol,66.1,3,1,casi_siempre,2,no,no,0,2,ama_de_casa,obrero,medio,4,ambos_padres,si,si,5,no,3,3,43
+44,41,16,F,3ro_secundaria,rural,La Paz,fiscal,espanol,94.6,1,0,casi_siempre,3,si,si,1,1,otro,conductor,medio,8,ambos_padres,no,no,3,si,3,3,43
+55,55,14,F,4to_secundaria,urbana,La Paz,particular,aymara,96.0,2,0,siempre,3,si,no,3,2,obrero,comerciante,medio,8,ambos_padres,si,si,1,no,5,3,66
+36,37,14,M,3ro_secundaria,urbana,Santa Cruz,fiscal,espanol,79.2,2,4,casi_siempre,3,si,no,1,2,ama_de_casa,comerciante,bajo,7,ambos_padres,si,no,2,si,4,1,40
+60,58,16,F,2do_secundaria,periurbana,Santa Cruz,fiscal,espanol,81.5,3,2,casi_siempre,4,si,si,2,2,comerciante,profesional,medio,9,ambos_padres,si,si,3,no,3,4,56
+39,50,16,F,4to_secundaria,urbana,Santa Cruz,fiscal,espanol,63.6,4,1,nunca,2,si,si,1,1,profesional,conductor,alto,3,solo_madre,si,no,4,no,2,1,47
+63,61,14,F,3ro_secundaria,urbana,Santa Cruz,de_convenio,espanol,88.2,3,1,a_veces,3,no,no,2,2,ama_de_casa,otro,medio,4,tutores,si,si,1,si,3,1,57
+67,68,14,M,2do_secundaria,urbana,Cochabamba,particular,espanol,88.9,5,1,casi_siempre,3,si,si,2,4,comerciante,otro,medio,3,ambos_padres,si,no,2,no,5,4,69
+55,60,15,M,6to_secundaria,periurbana,Cochabamba,fiscal,espanol,81.3,3,0,nunca,4,no,no,2,0,ama_de_casa,otro,medio,8,ambos_padres,si,si,4,si,4,1,60
+63,60,15,M,5to_secundaria,urbana,Santa Cruz,de_convenio,espanol,95.5,2,0,siempre,2,no,si,3,4,otro,comerciante,bajo,6,ambos_padres,si,no,1,no,4,2,67
+66,59,13,F,4to_secundaria,rural,Cochabamba,particular,espanol,78.0,4,0,casi_siempre,3,si,si,2,2,obrero,comerciante,medio,8,ambos_padres,si,si,2,si,4,1,61
+62,56,14,M,5to_secundaria,urbana,La Paz,fiscal,espanol,88.8,2,0,casi_siempre,2,si,si,2,4,comerciante,comerciante,bajo,6,ambos_padres,no,no,5,no,3,2,66
+69,66,16,F,2do_secundaria,rural,Cochabamba,fiscal,quechua,69.8,5,0,a_veces,3,si,no,2,3,comerciante,profesional,bajo,6,ambos_padres,si,si,3,no,5,4,70
+40,35,15,F,5to_secundaria,urbana,La Paz,fiscal,espanol,81.7,1,0,casi_siempre,2,si,no,3,2,otro,conductor,bajo,2,ambos_padres,no,no,2,si,4,1,35
+61,59,17,M,5to_secundaria,urbana,La Paz,particular,aymara,79.9,5,3,siempre,2,si,no,4,3,otro,conductor,alto,8,ambos_padres,si,no,1,si,2,2,72
+61,56,16,F,1ro_secundaria,urbana,Potosi,fiscal,quechua,84.7,1,2,siempre,4,si,no,3,4,otro,comerciante,bajo,9,ambos_padres,si,no,1,no,2,1,59
+51,65,17,F,2do_secundaria,urbana,Potosi,fiscal,espanol,77.6,4,1,nunca,3,no,no,1,2,ama_de_casa,obrero,medio,8,solo_madre,si,no,2,no,4,2,54
+58,41,13,M,5to_secundaria,urbana,La Paz,fiscal,espanol,80.4,3,0,siempre,5,si,si,0,2,ama_de_casa,otro,bajo,3,ambos_padres,si,no,4,no,5,1,59
+68,66,16,F,3ro_secundaria,urbana,La Paz,de_convenio,espanol,91.9,5,2,casi_siempre,5,si,si,2,2,profesional,obrero,alto,7,solo_padre,si,si,3,si,3,1,77
+60,68,12,M,2do_secundaria,urbana,Santa Cruz,fiscal,quechua,76.8,1,0,casi_siempre,3,si,si,2,3,comerciante,comerciante,bajo,5,tutores,no,si,4,no,5,1,62
+32,37,15,M,1ro_secundaria,periurbana,La Paz,de_convenio,guarani,62.7,3,1,casi_siempre,2,no,si,1,3,ama_de_casa,obrero,medio,5,tutores,si,no,5,si,4,1,35
+73,76,14,F,4to_secundaria,urbana,Cochabamba,de_convenio,espanol,100.0,5,0,nunca,3,si,si,2,3,ama_de_casa,profesional,alto,9,tutores,si,si,3,si,3,4,72
+49,50,14,F,6to_secundaria,urbana,La Paz,fiscal,quechua,98.6,3,1,a_veces,4,no,si,2,2,obrero,obrero,alto,6,ambos_padres,no,no,2,no,1,2,53
+60,54,16,F,5to_secundaria,periurbana,La Paz,fiscal,espanol,66.5,3,0,casi_siempre,3,no,no,2,3,obrero,profesional,bajo,9,ambos_padres,si,no,3,si,2,1,63
+63,48,16,F,3ro_secundaria,rural,Oruro,fiscal,espanol,90.3,4,2,casi_siempre,2,si,si,3,1,comerciante,comerciante,alto,5,ambos_padres,si,si,5,no,4,2,58
+68,65,12,F,1ro_secundaria,urbana,Oruro,de_convenio,aymara,76.0,3,3,siempre,3,si,si,1,2,obrero,otro,medio,9,solo_madre,si,si,4,no,3,1,64
+67,59,15,F,2do_secundaria,urbana,La Paz,fiscal,espanol,85.2,3,0,casi_siempre,4,si,si,1,0,comerciante,obrero,medio,4,solo_padre,no,si,1,no,3,3,69
+62,54,14,F,6to_secundaria,rural,Cochabamba,fiscal,espanol,85.5,3,0,a_veces,4,si,si,3,2,obrero,obrero,bajo,3,solo_padre,si,no,3,no,4,4,54
+67,60,14,F,6to_secundaria,urbana,La Paz,fiscal,espanol,79.2,5,4,siempre,2,si,no,2,2,comerciante,otro,bajo,3,ambos_padres,no,si,3,no,4,2,66
+56,66,16,M,5to_secundaria,rural,La Paz,fiscal,quechua,72.6,1,0,casi_siempre,4,si,no,3,2,ama_de_casa,comerciante,medio,9,solo_madre,no,no,5,no,2,3,59
+53,67,14,F,1ro_secundaria,urbana,Chuquisaca,de_convenio,espanol,73.7,2,2,casi_siempre,2,si,si,2,3,comerciante,comerciante,medio,3,ambos_padres,si,no,1,no,3,2,61
+60,59,17,M,1ro_secundaria,rural,Santa Cruz,fiscal,aymara,71.0,5,1,siempre,2,no,no,1,2,comerciante,conductor,medio,4,ambos_padres,si,no,3,no,4,1,58
+70,65,13,F,3ro_secundaria,urbana,Santa Cruz,particular,espanol,72.0,4,0,siempre,5,si,si,3,2,comerciante,profesional,medio,7,solo_madre,si,si,4,si,4,2,66
+58,52,15,M,4to_secundaria,rural,Oruro,fiscal,espanol,81.2,3,0,siempre,3,si,si,3,1,ama_de_casa,conductor,medio,2,ambos_padres,no,si,3,si,5,2,54
+59,61,15,F,4to_secundaria,urbana,Potosi,fiscal,quechua,73.4,3,0,siempre,3,si,si,3,2,otro,profesional,bajo,4,tutores,si,si,3,si,3,2,66
+59,70,13,M,4to_secundaria,periurbana,Oruro,de_convenio,espanol,90.2,2,1,siempre,1,si,si,2,1,ama_de_casa,comerciante,medio,3,ambos_padres,si,no,1,no,5,3,60
+52,53,14,M,6to_secundaria,urbana,La Paz,fiscal,quechua,99.8,2,0,siempre,5,si,no,2,0,ama_de_casa,obrero,bajo,3,solo_padre,si,no,2,no,4,2,50
+56,39,16,F,6to_secundaria,urbana,La Paz,de_convenio,espanol,75.0,3,0,casi_siempre,4,si,no,2,2,comerciante,comerciante,medio,8,ambos_padres,si,no,2,si,4,4,57
+53,57,16,M,2do_secundaria,periurbana,Santa Cruz,fiscal,espanol,84.9,3,0,nunca,4,si,si,1,2,comerciante,conductor,medio,3,solo_padre,no,no,5,si,4,3,60
+73,74,14,F,6to_secundaria,urbana,Cochabamba,fiscal,espanol,88.0,3,1,casi_siempre,4,no,si,4,2,comerciante,obrero,alto,7,solo_madre,si,no,2,no,3,2,58
+31,26,15,M,6to_secundaria,rural,Chuquisaca,fiscal,aymara,87.7,1,2,a_veces,2,si,si,1,2,profesional,otro,bajo,5,solo_padre,si,si,3,no,2,2,29
+50,52,12,M,1ro_secundaria,urbana,Santa Cruz,de_convenio,espanol,82.9,5,4,siempre,3,si,no,4,2,comerciante,conductor,bajo,2,ambos_padres,no,no,3,no,4,1,43
+68,71,13,M,2do_secundaria,rural,Beni,de_convenio,quechua,90.9,5,0,siempre,3,si,no,2,4,profesional,comerciante,bajo,4,tutores,no,no,2,si,4,4,64

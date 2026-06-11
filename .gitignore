@@ -1,0 +1,8 @@
+src/node_modules/
+src/package-lock.json
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.env
